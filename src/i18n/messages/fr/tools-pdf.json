@@ -1,0 +1,400 @@
+{
+  "mergePdf": {
+    "metaTitle": "Fusionner des PDF — Assemblez vos fichiers en ligne",
+    "metaDescription": "Fusionnez plusieurs fichiers PDF en un seul document, directement dans votre navigateur. Réordonnez, supprimez, téléchargez. Sans téléversement ni filigrane.",
+    "intro": "Combinez plusieurs fichiers PDF en un document unique. Ajoutez vos fichiers, mettez-les dans l'ordre souhaité et téléchargez le résultat — tout se passe sur votre appareil.",
+    "guide": {
+      "title": "Comment fusionner des PDF",
+      "steps": [
+        "Cliquez sur la zone de dépôt (ou glissez-y vos fichiers PDF) pour les ajouter.",
+        "Réordonnez la liste avec les flèches ; le document final suivra exactement cet ordre.",
+        "Supprimez un fichier avec l'icône corbeille si vous changez d'avis.",
+        "Cliquez sur Fusionner — le PDF combiné se télécharge immédiatement.",
+        "Les fichiers protégés par mot de passe sont refusés avec un message clair ; déverrouillez-les d'abord."
+      ]
+    },
+    "howItWorks": {
+      "title": "Fonctionnement de la fusion",
+      "body": "Chaque page de chaque document est copiée dans un nouveau PDF construit par votre navigateur, en préservant la taille, le contenu et l'orientation des pages. Les fichiers ne sont jamais téléversés : l'opération s'exécute entièrement sur votre appareil, grâce à un moteur PDF exécuté localement."
+    },
+    "examples": {
+      "title": "Exemples concrets",
+      "items": [
+        "Regrouper des pages numérisées en un contrat unique.",
+        "Fusionner une lettre de motivation, un CV et des certificats en un seul dossier de candidature.",
+        "Rassembler plusieurs factures en une archive mensuelle.",
+        "Assembler des supports de cours avant de les partager avec une classe."
+      ]
+    },
+    "useCases": {
+      "title": "Dans quels cas l'utiliser",
+      "items": [
+        "Candidatures administratives exigeant un PDF unique.",
+        "Étudiants assemblant devoirs et annexes.",
+        "Indépendants regroupant devis et pièces justificatives.",
+        "Toute personne fusionnant des PDF sans vouloir téléverser de fichiers confidentiels."
+      ]
+    },
+    "limitations": {
+      "title": "Limites techniques",
+      "items": [
+        "Jusqu'à 10 fichiers à la fois et 50 Mo par fichier, pour garder le navigateur réactif.",
+        "Les PDF protégés par mot de passe doivent être déverrouillés avant la fusion.",
+        "Les éléments interactifs comme les champs de formulaires sont aplatis pendant la fusion."
+      ]
+    },
+    "faq": {
+      "title": "Questions fréquentes",
+      "items": [
+        {
+          "q": "Mes PDF sont-ils téléversés sur un serveur ?",
+          "a": "Non. La fusion s'effectue entièrement dans votre navigateur et les fichiers ne quittent jamais votre appareil. Vous pouvez même vous déconnecter d'Internet après le chargement de la page."
+        },
+        {
+          "q": "Puis-je changer l'ordre des fichiers ?",
+          "a": "Oui, utilisez les flèches haut et bas à côté de chaque fichier. Le document fusionné suit exactement l'ordre affiché dans la liste."
+        },
+        {
+          "q": "Que se passe-t-il avec les PDF protégés ?",
+          "a": "Ils sont détectés et refusés avec un message explicite, car un document protégé ne peut pas être traité sans son mot de passe."
+        },
+        {
+          "q": "Y a-t-il un filigrane ou une limite ?",
+          "a": "Aucun filigrane, aucun quota quotidien : le PDF fusionné reflète exactement vos fichiers, et l'outil reste gratuit."
+        }
+      ]
+    },
+    "ui": {
+      "fileList": "{count, plural, one {# fichier sélectionné} other {# fichiers sélectionnés}}",
+      "pagesCount": "{count, plural, one {# page} other {# pages}}",
+      "mergeButton": "Fusionner les PDF",
+      "invalidOrProtected": "« {name} » n'a pas pu être lu : il est soit corrompu, soit protégé par mot de passe.",
+      "mergedOk": "PDF fusionné créé ({size}).",
+      "downloadStarted": "Votre téléchargement a démarré automatiquement.",
+      "orderNote": "Les pages apparaissent dans l'ordre de la liste ci-dessus."
+    }
+  },
+  "compressPdf": {
+    "metaTitle": "Compresser un PDF — Réduire la taille en ligne",
+    "metaDescription": "Réduisez la taille de vos PDF dans votre navigateur : optimisation sans perte ou compression forte avec qualité réglable. Résultats honnêtes, sans fausse promesse.",
+    "intro": "Réduisez la taille de vos fichiers PDF directement dans le navigateur. Choisissez une optimisation sans perte ou un niveau de compression fort, et obtenez un rapport honnête du résultat réellement obtenu.",
+    "guide": {
+      "title": "Comment compresser un PDF",
+      "steps": [
+        "Importez votre PDF avec la zone de dépôt.",
+        "Choisissez un niveau : réécriture sans perte, ou compression forte (150/96 DPI) qui rastérise les pages.",
+        "Cliquez sur Compresser et attendez la fin — la progression s'affiche page par page.",
+        "Lisez le résultat : tailles avant/après et pourcentage de réduction.",
+        "Téléchargez le fichier compressé — ou l'original si aucune réduction n'était possible."
+      ]
+    },
+    "howItWorks": {
+      "title": "Deux niveaux, un compte rendu honnête",
+      "body": "L'optimisation sans perte réécrit le document avec une compression moderne sans toucher au contenu : les gains sont réels mais modestes. La compression forte transforme chaque page en image optimisée à 150 ou 96 DPI, ce qui réduit fortement les documents riches en images mais retire la sélection du texte. Le résultat n'est jamais truqué : si le fichier n'a pas rétréci, l'outil le dit et conserve votre original intact."
+    },
+    "examples": {
+      "title": "Exemples concrets",
+      "items": [
+        "Faire passer un document numérisé sous la limite de pièce jointe d'un e-mail.",
+        "Alléger un portfolio ou un rapport illustré avant un téléversement.",
+        "Optimiser un PDF pour un site qui plafonne la taille des fichiers.",
+        "Préparer des candidatures universitaires limitées en poids."
+      ]
+    },
+    "useCases": {
+      "title": "Dans quels cas l'utiliser",
+      "items": [
+        "Bureaux contournant les limites de pièces jointes.",
+        "Étudiants et chercheurs soumettant sur des portails plafonnés.",
+        "Toute personne partageant des documents numérisés.",
+        "Webmasters optimisant des ressources téléchargeables."
+      ]
+    },
+    "limitations": {
+      "title": "Limites techniques",
+      "items": [
+        "Les possibilités de compression dépendent entièrement du contenu : un PDF déjà optimisé ne pourra sans doute pas être réduit — et nous vous le dirons honnêtement.",
+        "La compression forte convertit les pages en images : le texte n'est plus sélectionnable et la qualité est réduite.",
+        "Les fichiers jusqu'à 50 Mo et 200 pages sont pris en charge ; au-delà, le navigateur peut peiner."
+      ]
+    },
+    "faq": {
+      "title": "Questions fréquentes",
+      "items": [
+        {
+          "q": "Mon PDF va-t-il toujours rétrécir ?",
+          "a": "Non, et nous ne prétendrons jamais le contraire. Si le fichier est déjà optimisé, l'outil affiche « aucune réduction possible » et vous rend votre fichier original intact."
+        },
+        {
+          "q": "Quelle différence entre sans perte et forte ?",
+          "a": "Sans perte réempaquette le contenu existant — le texte reste sélectionnable, mais les gains sont souvent faibles. Forte re-rend les pages en images compressées — bien plus léger pour les scans et documents illustrés, mais le texte devient une image."
+        },
+        {
+          "q": "La compression affecte-t-elle la qualité ?",
+          "a": "Sans perte : non. Forte : oui, proportionnellement au DPI choisi (150 conserve une bonne lisibilité, 96 est plus léger). Utilisez forte pour les scans, sans perte pour les documents texte."
+        },
+        {
+          "q": "Mon fichier est-il téléversé quelque part ?",
+          "a": "Jamais. Toute la compression se déroule dans votre navigateur ; le fichier ne quitte pas votre appareil."
+        }
+      ]
+    },
+    "ui": {
+      "levelLabel": "Niveau de compression",
+      "losslessTitle": "Optimisation sans perte",
+      "losslessDesc": "Réécrit le document avec une compression moderne. Le texte reste sélectionnable ; les gains sont généralement modestes.",
+      "strong150Title": "Compression forte — 150 DPI",
+      "strong96Title": "Compression forte — 96 DPI",
+      "strong150Desc": "Re-rend chaque page en image optimisée. Idéal pour les documents numérisés ; bonne lisibilité.",
+      "strong96Desc": "Réduction maximale. Les pages deviennent des images légères ; lisibilité réduite en zoom.",
+      "compressButton": "Compresser le PDF",
+      "dependsOnContent": "La réduction possible dépend du contenu de votre document.",
+      "processingPage": "Traitement de la page {page}/{total}…",
+      "reduced": "Fichier réduit de {percent} % !",
+      "notReduced": "Aucune réduction possible : votre PDF est déjà bien optimisé. Le fichier original est conservé.",
+      "downloadCompressed": "Télécharger le PDF compressé",
+      "downloadOriginal": "Télécharger le fichier original",
+      "resultNote": "Le résultat reflète la taille réelle du fichier généré — aucune compression simulée.",
+      "rasterWarning": "Ce niveau re-rend chaque page en image JPEG. En conséquence, le texte ne sera plus sélectionnable ni recherchable, les liens et zones cliquables cesseront de fonctionner et les graphiques vectoriels seront aplatis. Les propriétés du document et les champs de formulaire sont également perdus. Choisissez le niveau sans perte si vous devez conserver le texte intact."
+    }
+  },
+  "pdfToImage": {
+    "metaTitle": "PDF vers image — Convertissez les pages en PNG ou JPG",
+    "metaDescription": "Convertissez les pages d'un PDF en images PNG ou JPG dans votre navigateur : aperçus, qualité et résolution réglables, téléchargement unique ou ZIP. Gratuit.",
+    "intro": "Transformez les pages d'un PDF en images PNG ou JPG. Prévisualisez chaque page, sélectionnez exactement celles qu'il vous faut, choisissez la résolution et la qualité, puis téléchargez une image unique ou une archive ZIP.",
+    "guide": {
+      "title": "Comment convertir un PDF en images",
+      "steps": [
+        "Importez votre PDF ; chaque page apparaît en miniature.",
+        "Cliquez sur les pages à convertir (ou sélectionnez-les toutes d'un clic).",
+        "Choisissez le format (PNG sans perte, JPG plus léger) et la qualité.",
+        "Choisissez la résolution : 1x taille écran, les valeurs supérieures donnent plus net.",
+        "Convertissez — une image unique se télécharge directement, plusieurs pages arrivent en ZIP."
+      ]
+    },
+    "howItWorks": {
+      "title": "Rendu dans votre navigateur",
+      "body": "Chaque page sélectionnée est rendue par le même moteur PDF que celui des navigateurs, puis convertie au format d'image choisi. Le rendu se fait à la résolution exacte demandée, et tout le processus reste sur votre appareil."
+    },
+    "examples": {
+      "title": "Exemples concrets",
+      "items": [
+        "Extraire une page d'un rapport pour une présentation.",
+        "Transformer un formulaire numérisé en images pour une messagerie.",
+        "Créer des aperçus PNG des pages d'un catalogue pour un site.",
+        "Convertir les pages d'un document signé pour un portail qui n'accepte que des images."
+      ]
+    },
+    "useCases": {
+      "title": "Dans quels cas l'utiliser",
+      "items": [
+        "Bureaux extrayant des pages pour des diaporamas et e-mails.",
+        "Étudiants capturant des schémas depuis des PDF de cours.",
+        "Designers récupérant des aperçus depuis des documents.",
+        "Toute personne ayant besoin de JPG/PNG plutôt que de PDF."
+      ]
+    },
+    "limitations": {
+      "title": "Limites techniques",
+      "items": [
+        "Documents jusqu'à 200 pages et 50 Mo pris en charge.",
+        "Les très hautes résolutions multiplient le poids des fichiers — 2x ou 3x suffisent généralement.",
+        "Les PDF protégés par mot de passe ne peuvent pas être traités."
+      ]
+    },
+    "faq": {
+      "title": "Questions fréquentes",
+      "items": [
+        {
+          "q": "Faut-il choisir PNG ou JPG ?",
+          "a": "PNG est sans perte, idéal pour le texte, les captures et les schémas. JPG produit des fichiers bien plus légers et convient aux photos ou scans. Le curseur de qualité ne s'applique qu'au JPG."
+        },
+        {
+          "q": "Comment convertir toutes les pages d'un coup ?",
+          "a": "Cliquez sur « Tout sélectionner » puis convertissez — vous obtiendrez une archive ZIP contenant une image par page."
+        },
+        {
+          "q": "Que signifient 1x, 2x, 3x ?",
+          "a": "C'est le niveau de zoom du rendu. 1x correspond à la taille naturelle du PDF (environ 72 DPI) ; 2x et 3x doublent ou triplent la résolution pour des images plus nettes."
+        },
+        {
+          "q": "Mon document quitte-t-il mon ordinateur ?",
+          "a": "Non. Le rendu, la conversion et même la création du ZIP se déroulent localement dans votre navigateur."
+        }
+      ]
+    },
+    "ui": {
+      "pagesTotal": "{count, plural, one {# page} other {# pages}}",
+      "formatLabel": "Format",
+      "qualityLabel": "Qualité (JPG)",
+      "scaleLabel": "Résolution",
+      "scale1x": "1x — normale",
+      "scale15x": "1.5x — nette",
+      "scale2x": "2x — très nette",
+      "scale3x": "3x — maximale",
+      "selectedCount": "{count, plural, one {# page sélectionnée} other {# pages sélectionnées}}",
+      "selectAll": "Tout sélectionner",
+      "deselectAll": "Tout désélectionner",
+      "convertButton": "Convertir et télécharger ({count, plural, one {# page} other {# pages}})",
+      "convertingPage": "Conversion de la page {page}/{total}…"
+    }
+  },
+  "splitPdf": {
+    "metaTitle": "Diviser un PDF — Extraire des pages en ligne",
+    "metaDescription": "Extrayez des pages ou plages de pages d'un PDF (ex. 1-3, 5, 8-10) dans un nouveau document, directement dans votre navigateur. Gratuit, sans téléversement.",
+    "intro": "Extrayez exactement les pages dont vous avez besoin d'un PDF. Saisissez des plages comme 1-3, 5 ou 8-10, et téléchargez un nouveau document ne contenant que ces pages.",
+    "guide": {
+      "title": "Comment diviser un PDF",
+      "steps": [
+        "Importez votre PDF — le nombre de pages s'affiche.",
+        "Saisissez les pages à extraire, avec des pages simples (« 7 ») et des plages (« 1-3 »), séparées par des virgules.",
+        "La saisie est validée au fil de l'écriture : les pages impossibles sont signalées immédiatement.",
+        "Cliquez sur Extraire, puis téléchargez le nouveau PDF."
+      ]
+    },
+    "howItWorks": {
+      "title": "Une vraie extraction, pas des captures",
+      "body": "Les pages sélectionnées sont copiées du document original dans un nouveau PDF avec leur qualité, leur texte et leurs vecteurs d'origine. Rien n'est re-rendu ni recompressé : les pages extraites sont identiques au pixel près à la source."
+    },
+    "examples": {
+      "title": "Exemples concrets",
+      "items": [
+        "Extraire les pages 10 à 15 d'un rapport pour ne partager qu'une section.",
+        "Séparer un formulaire multipage pour ne garder que les pages utiles.",
+        "Sortir un chapitre d'un livre numérisé.",
+        "Créer un extrait d'une page d'un long contrat."
+      ]
+    },
+    "useCases": {
+      "title": "Dans quels cas l'utiliser",
+      "items": [
+        "Bureaux n'envoyant que les pages pertinentes.",
+        "Étudiants extrayant des exercices d'un cahier.",
+        "Comptables séparant des factures d'un relevé.",
+        "Toute personne ayant besoin des pages 2 à 4 d'un document de 40 pages."
+      ]
+    },
+    "limitations": {
+      "title": "Limites techniques",
+      "items": [
+        "Documents jusqu'à 200 pages et 50 Mo.",
+        "L'outil extrait les pages dans un seul document ; pour plusieurs fichiers distincts, relancez-le plage par plage.",
+        "Les PDF protégés par mot de passe sont refusés avec un message explicite."
+      ]
+    },
+    "faq": {
+      "title": "Questions fréquentes",
+      "items": [
+        {
+          "q": "Comment écrire les pages voulues ?",
+          "a": "Pages simples et plages, séparées par des virgules : « 1-3, 5, 8-10 ». L'ordre est normalisé automatiquement et les doublons ignorés."
+        },
+        {
+          "q": "Puis-je obtenir plusieurs PDF distincts d'un coup ?",
+          "a": "La version actuelle produit un document par extraction. Pour plusieurs fichiers, répétez l'opération avec chaque plage — c'est instantané."
+        },
+        {
+          "q": "L'extraction perd-elle en qualité ?",
+          "a": "Non. Les pages sont copiées telles quelles depuis le document original, sans re-rendu ni recompression."
+        }
+      ]
+    },
+    "ui": {
+      "pagesTotal": "{count, plural, one {# page} other {# pages}}",
+      "rangesLabel": "Pages à extraire",
+      "rangesPlaceholder": "ex. 1-3, 5, 8-10",
+      "rangesHint": "Votre document contient {count, plural, one {# page} other {# pages}}. Séparez les pages et plages par des virgules — chaque partie devient un PDF distinct.",
+      "previewCount": "{count, plural, one {# document} other {# documents}} seront créés ({pages, plural, one {# page} other {# pages}} extraites au total).",
+      "errorPageNotFound": "Ce document n'a pas autant de pages (maximum : {max}).",
+      "errorRange": "Le début d'une plage ne doit pas dépasser sa fin.",
+      "errorFormat": "Utilisez des nombres et des plages comme « 1-3, 5 ».",
+      "errorTooMany": "Trop de documents demandés ({max} maximum). Regroupez vos pages en moins de plages.",
+      "extractButton": "Extraire les pages",
+      "extractedOk": "{count, plural, one {# document PDF a été créé} other {# documents PDF ont été créés}} avec succès.",
+      "docPages": "{count, plural, one {# page} other {# pages}}",
+      "downloadDoc": "Télécharger",
+      "downloadZip": "Télécharger les {count} PDF (ZIP)",
+      "downloadSplit": "Télécharger le PDF extrait"
+    }
+  },
+  "rotatePdf": {
+    "metaTitle": "Pivoter un PDF — Rotation 90, 180 ou 270° en ligne",
+    "metaDescription": "Faites pivoter toutes les pages ou seulement certaines pages d'un PDF à 90°, 180° ou 270°, avec aperçus en direct. 100 % dans votre navigateur, gratuit.",
+    "intro": "Corrigez les pages mal orientées : faites pivoter toutes les pages — ou seulement celles que vous choisissez — à 90°, 180° ou 270°, et téléchargez le document corrigé.",
+    "guide": {
+      "title": "Comment pivoter un PDF",
+      "steps": [
+        "Importez votre PDF — les pages s'affichent en miniatures.",
+        "Cliquez sur les pages à pivoter (par défaut, toutes les pages sont ciblées).",
+        "Choisissez l'angle (90°, 180° ou 270°) et le mode : s'ajouter à la rotation actuelle ou angle absolu.",
+        "Cliquez sur Pivoter ; les miniatures se mettent à jour avec la nouvelle orientation.",
+        "Téléchargez le document pivoté quand le résultat vous convient."
+      ]
+    },
+    "howItWorks": {
+      "title": "Des rotations qui se cumulent correctement",
+      "body": "La rotation est stockée dans le document lui-même, exactement comme le font les éditeurs PDF de bureau. Le mode relatif s'ajoute à l'angle courant (90° deux fois donne 180°) ; le mode absolu force l'angle choisi quel que soit le point de départ. Le contenu des pages n'est pas modifié — seule son orientation change."
+    },
+    "examples": {
+      "title": "Exemples concrets",
+      "items": [
+        "Corriger des numérisations sorties en travers.",
+        "Passer un tableau paysage en portrait pour une lecture homogène.",
+        "Redresser une page mal orientée dans un document sinon parfait.",
+        "Préparer un document pour une impression recto-verso."
+      ]
+    },
+    "useCases": {
+      "title": "Dans quels cas l'utiliser",
+      "items": [
+        "Toute personne numérisant des documents au scanner ou au téléphone.",
+        "Bureaux corrigeant des pages faxées ou scannées.",
+        "Étudiants redressant des polycopiés.",
+        "Imprimeurs préparant des documents pour la reliure."
+      ]
+    },
+    "limitations": {
+      "title": "Limites techniques",
+      "items": [
+        "Documents jusqu'à 200 pages et 50 Mo (les grilles d'aperçu sont limitées à 200 pages).",
+        "La rotation s'applique à des pages entières ; le contenu d'une image numérisée ne peut pas être pivoté séparément.",
+        "Les PDF protégés par mot de passe ne peuvent pas être traités."
+      ]
+    },
+    "faq": {
+      "title": "Questions fréquentes",
+      "items": [
+        {
+          "q": "Que faire en cas d'erreur de rotation ?",
+          "a": "Réappliquez simplement une rotation : une page tournée deux fois à 90° se retrouve à 180°. Pour revenir à l'orientation initiale, appliquez l'angle inverse."
+        },
+        {
+          "q": "Puis-je ne pivoter que certaines pages ?",
+          "a": "Oui, cliquez sur les pages à cibler avant de pivoter. Sans sélection, la rotation s'applique à tout le document."
+        },
+        {
+          "q": "La qualité est-elle affectée ?",
+          "a": "Non. La rotation modifie seulement les métadonnées d'orientation de chaque page ; le contenu est copié sans aucune recompression."
+        },
+        {
+          "q": "L'outil conserve-t-il le fichier original ?",
+          "a": "Votre fichier original n'est jamais modifié sur le disque : la version pivotée est un nouveau téléchargement, et rien n'est téléversé."
+        }
+      ]
+    },
+    "ui": {
+      "pagesTotal": "{count, plural, one {# page} other {# pages}}",
+      "angleLabel": "Rotation",
+      "modeLabel": "Mode",
+      "relative": "Ajouter à l'angle actuel",
+      "absolute": "Angle absolu",
+      "selectedCount": "{count, plural, one {# page sélectionnée} other {# pages sélectionnées}}",
+      "selectAll": "Tout sélectionner",
+      "deselectAll": "Tout désélectionner",
+      "noSelectionNote": "Sans sélection, la rotation s'applique à toutes les pages.",
+      "rotateButton": "Pivoter",
+      "rotatedOk": "Rotation appliquée. Vérifiez les aperçus et téléchargez quand vous êtes prêt.",
+      "downloadRotated": "Télécharger le PDF pivoté"
+    }
+  }
+}

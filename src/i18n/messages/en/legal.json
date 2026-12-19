@@ -1,0 +1,177 @@
+{
+  "legal": {
+    "about": {
+      "title": "About SmartTools Hub",
+      "metaTitle": "About Us — Our Mission and How the Tools Work | SmartTools Hub",
+      "metaDescription": "Learn about SmartTools Hub: 20 free online tools that process your text, PDFs and images locally in your browser, with privacy by design.",
+      "intro": "SmartTools Hub is a collection of 20 free online tools for working with text, PDF documents and images. The project was born from a simple observation: most “free” online tools ask you to upload your files to their servers, create an account, or push you toward a paid plan.",
+      "sections": [
+        {
+          "heading": "Our mission",
+          "body": "We believe simple digital tasks — counting words, merging PDFs, compressing an image — should not require giving your documents to a third party. Every tool on this platform is engineered to run entirely inside your web browser. Your files and texts are processed on your own device and are never transmitted to us."
+        },
+        {
+          "heading": "How it is possible",
+          "body": "Modern browsers are powerful application platforms. Using standard web technologies (canvas rendering, Web Workers, in-browser PDF and image libraries), all the processing that competitors perform on their servers can happen on your computer or phone. The result is faster for you and private by design."
+        },
+        {
+          "heading": "Our commitments",
+          "body": "Free core features, no account required, no watermarks, no artificial limits on the number of tasks. We do not collect the content you process. The interface is fully available in English and French, on desktop as well as mobile."
+        },
+        {
+          "heading": "How the project is funded",
+          "body": "The platform may later be supported by advertising. If and when advertising is enabled, it will be clearly separated from the tools, will never interfere with their use, and will only run with your consent where required. The tools themselves will remain free and fully functional."
+        },
+        {
+          "heading": "Technology and quality",
+          "body": "The platform is built with modern, open web standards. Each tool ships with automated tests, and none of them is a mock-up: every button you see performs the real action it announces. If a technical limit exists (for example on file size), the tool tells you clearly rather than failing silently."
+        }
+      ]
+    },
+    "contact": {
+      "title": "Contact",
+      "metaTitle": "Contact Us — Questions, Feedback and Bug Reports | SmartTools Hub",
+      "metaDescription": "Get in touch with the SmartTools Hub team: report a bug, suggest a new tool or ask a question about the platform.",
+      "intro": "Found a bug, spotted a mistake, or want to suggest a new tool? We would love to hear from you.",
+      "emailTitle": "By email",
+      "emailBody": "Write to us at the address below. We read every message.",
+      "responseTime": "We usually answer within a few business days. Please write in English or French.",
+      "bugTitle": "Reporting a bug",
+      "bugBody": "To help us fix problems quickly, mention: the tool you were using, your browser and its version, and what you expected to happen versus what actually happened.",
+      "ideaTitle": "Suggesting a tool",
+      "bugBody2": "",
+      "ideaBody": "New tool ideas are welcome. Before building a new tool, we check that it can run locally in the browser and that it genuinely simplifies a real task."
+    },
+    "privacy": {
+      "title": "Privacy Policy",
+      "metaTitle": "Privacy Policy — Local Processing, Zero Upload | SmartTools Hub",
+      "metaDescription": "SmartTools Hub processes your text, PDFs and images locally in your browser. Read exactly what we collect — and do not collect — in our privacy policy.",
+      "updated": "Last updated: {date}",
+      "intro": "This policy explains honestly what happens to your data when you use SmartTools Hub. In short: the files and texts you process never leave your device.",
+      "sections": [
+        {
+          "heading": "Local processing of your files and texts",
+          "body": "All 20 tools run entirely inside your web browser. When you count words, merge PDFs, compress images or generate a QR code, the processing happens on your device using JavaScript executed locally. Your files are not uploaded to our servers, not stored, not read by us and not shared with anyone. Closing the page erases everything from the browser memory."
+        },
+        {
+          "heading": "What we do not collect",
+          "body": "We do not collect the content you process: no texts, no documents, no images, no URLs entered into the tools, and no personal data you type into the tools (names, citations, numbers). There is no account system, so we do not have your email unless you contact us directly."
+        },
+        {
+          "heading": "Technical data and analytics",
+          "body": "Like most websites, our hosting provider records standard, privacy-respecting technical logs (page URLs, dates, browser type) used to keep the site running and to detect abuse. If the site owner activates Google Analytics, it will only measure anonymous visits and interactions with the tools (for example “the PDF merger was used”) — never the content processed inside them — and only after your consent, which you can give or decline in the cookie banner."
+        },
+        {
+          "heading": "Cookies and local storage",
+          "body": "We use browser local storage to remember purely functional preferences: your interface language, your theme (light/dark), your favorite tools and your cookie choices. These are stored on your device, are never sent to us and contain no personal data. Advertising or analytics cookies are only set after your explicit consent, and only if the corresponding services are enabled."
+        },
+        {
+          "heading": "Advertising",
+          "body": "Advertising is currently disabled. If it is enabled in the future through Google AdSense, ads may use cookies subject to your consent. Google, as a third-party vendor, uses cookies to serve ads based on your prior visits to this or other websites. You can opt out of personalized advertising through Google Ads Settings. The exact list of advertising cookies would then be described in our Cookie Policy, which would be updated accordingly."
+        },
+        {
+          "heading": "Your rights",
+          "body": "Depending on your country, you may have rights over your personal data (access, rectification, erasure). Since we do not collect or store the content you process, most of these rights concern nothing but the optional analytics described above. To exercise them, contact us at the address given on the contact page."
+        },
+        {
+          "heading": "Children",
+          "body": "The platform is safe for general audiences and does not knowingly collect any data from children, nor from anyone else, beyond what is described above."
+        },
+        {
+          "heading": "Changes to this policy",
+          "body": "If this policy changes, the new version will be published on this page with an updated date. If a change significantly affects your rights, it will be highlighted on the site."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Terms of Service",
+      "metaTitle": "Terms of Service — Simple, Fair Rules for Using Our Free Tools | SmartTools Hub",
+      "metaDescription": "Read the terms of use of SmartTools Hub: free online tools provided as-is, with local processing and no account required.",
+      "updated": "Last updated: {date}",
+      "intro": "These terms describe the rules for using SmartTools Hub. By using the site, you accept them.",
+      "sections": [
+        {
+          "heading": "The service",
+          "body": "SmartTools Hub provides free online tools for text, PDF and image processing. The tools run in your browser and do not require an account. The service is provided to you free of charge, with no guarantee of availability."
+        },
+        {
+          "heading": "Acceptable use",
+          "body": "You agree not to use the platform for illegal purposes, not to attempt to disrupt its operation, and not to use automated systems to overload it. The tools are intended for lawful content that you own or are allowed to process."
+        },
+        {
+          "heading": "No professional advice",
+          "body": "The tools perform technical operations (counting, converting, compressing). They do not constitute professional, legal, financial or academic advice. Results — including generated citations — should be verified before being used in important work."
+        },
+        {
+          "heading": "Limitation of liability",
+          "body": "The service is provided “as is”, without warranty of any kind. While every tool is tested, we cannot be held responsible for data loss, corrupted files or any damage resulting from the use of the platform. Always keep a backup of your original files before processing them."
+        },
+        {
+          "heading": "Your content",
+          "body": "Since your content is processed locally and never reaches our servers, we claim no rights over it. What you process in the tools remains entirely yours."
+        },
+        {
+          "heading": "Changes and termination",
+          "body": "We may modify, suspend or discontinue any part of the service, including individual tools, at any time. These terms may be updated; the current version is always available on this page."
+        }
+      ]
+    },
+    "cookies": {
+      "title": "Cookie Policy",
+      "metaTitle": "Cookie Policy — What We Store and Why | SmartTools Hub",
+      "metaDescription": "SmartTools Hub uses only functional local storage by default. Learn which cookies may be used and how to control them.",
+      "updated": "Last updated: {date}",
+      "intro": "This policy lists the cookies and local storage used by SmartTools Hub. Good news: by default, the site works without any tracking cookies.",
+      "sections": [
+        {
+          "heading": "Local storage used by the tools",
+          "body": "To remember your preferences, the site stores a few values in your browser's local storage: your interface language, your light/dark theme preference, your favorite tools, your recently used tools and your cookie choices. These values stay on your device, are never transmitted to us, and contain no personal data."
+        },
+        {
+          "heading": "No cookies by default",
+          "body": "When you simply browse and use the tools, no advertising or analytics cookie is set. The platform runs entirely without tracking."
+        },
+        {
+          "heading": "Analytics cookies (optional)",
+          "body": "If the site owner activates Google Analytics — currently disabled — and only if you consent through the cookie banner, Google may set cookies to measure anonymous site usage (pages viewed, tools used). These cookies never contain the content you process in the tools."
+        },
+        {
+          "heading": "Advertising cookies (optional)",
+          "body": "If advertising is enabled later through Google AdSense — currently disabled — and only with your consent, Google and its partners may set cookies to serve and measure ads, including personalized ones. You can opt out of personalized ads at any time in Google's Ads Settings."
+        },
+        {
+          "heading": "Managing your choices",
+          "body": "You can change or withdraw your consent at any time using the “Cookie preferences” link in the footer. You can also clear local storage and cookies directly in your browser settings at any time — the site will continue to work normally."
+        }
+      ]
+    },
+    "disclaimer": {
+      "title": "Disclaimer",
+      "metaTitle": "Disclaimer — Limits of the Tools, Honest Information | SmartTools Hub",
+      "metaDescription": "Understand the technical limits of SmartTools Hub tools: file processing done locally, results to verify, citations to check.",
+      "intro": "We prefer to be transparent about what our tools can and cannot do. This page summarizes their limits.",
+      "sections": [
+        {
+          "heading": "Tools provided as-is",
+          "body": "Every tool is tested before release, but no software is perfect. Before relying on a result for important work (a contract, an assignment, a publication), take a moment to verify the output and always keep your original files."
+        },
+        {
+          "heading": "PDF and image processing limits",
+          "body": "PDF and image processing happens in your browser, which means it is limited by your device's memory. Very large files may be rejected or processed slowly. Compression results depend entirely on the input file: a PDF or image that is already optimized may not shrink further, and we will always tell you honestly when no reduction was achieved."
+        },
+        {
+          "heading": "Word counts and statistics",
+          "body": "Word and character counts follow standard rules, but different institutions (universities, publishers) may count words differently — for example regarding hyphenated words, numbers or citations. If your work is graded on a word count, check which rules apply."
+        },
+        {
+          "heading": "Citations generated by the tool",
+          "body": "The citation generator formats the information you provide according to APA and MLA conventions. It does not verify your sources and does not invent missing information. Always check the generated references against the official style guide used by your school or publisher, as local variations exist."
+        },
+        {
+          "heading": "No professional advice",
+          "body": "Nothing on this platform — including calculations and generated content — constitutes professional advice of any kind."
+        }
+      ]
+    }
+  }
+}

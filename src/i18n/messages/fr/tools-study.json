@@ -1,0 +1,249 @@
+{
+  "percentageCalculator": {
+    "metaTitle": "Calculateur de pourcentage — Avec étapes, outil gratuit",
+    "metaDescription": "Calculez des pourcentages avec les étapes affichées : X % d'un nombre, pourcentage entre deux valeurs, augmentation, diminution et variation.",
+    "intro": "Calculez n'importe quel pourcentage en quelques secondes — avec l'affichage complet des étapes de calcul, pour vérifier (et comprendre) le résultat obtenu.",
+    "guide": {
+      "title": "Comment utiliser le calculateur de pourcentage",
+      "steps": [
+        "Choisissez le mode de calcul en haut.",
+        "Saisissez vos deux nombres (les décimales sont acceptées, ex. 12,5).",
+        "Le résultat apparaît instantanément, avec le pourcentage en gras.",
+        "Lisez les étapes sous le résultat, et copiez-les si besoin de justifier votre travail."
+      ]
+    },
+    "howItWorks": {
+      "title": "Cinq modes, toujours avec les étapes",
+      "body": "« X % de N » multiplie le nombre par le pourcentage divisé par 100. « Pourcentage entre » divise la première valeur par la seconde et multiplie par 100. Augmentation et diminution comparent l'écart à la valeur de départ. Tous les modes affichent les opérations intermédiaires, et la division par zéro (comme « quel pourcentage de 0 ? ») est refusée avec un message clair au lieu d'un code d'erreur."
+    },
+    "examples": {
+      "title": "Exemples concrets",
+      "items": [
+        "Une veste à 120 € avec −30 % : 30 % de 120 = 36 € de remise.",
+        "Vous avez obtenu 42 sur 50 : 42 représente 84 % de 50.",
+        "Un prix est passé de 80 € à 100 € : soit une augmentation de 25 %.",
+        "Votre épargne est passée de 2 000 € à 2 400 € : une variation de 20 %."
+      ]
+    },
+    "useCases": {
+      "title": "Dans quels cas l'utiliser",
+      "items": [
+        "Étudiants vérifiant leurs devoirs avec les étapes pour les justifier.",
+        "Consommateurs calculant remises et TVA.",
+        "Vendeurs calculant marges et évolutions de prix.",
+        "Toute personne comparant deux valeurs vite et fiablement."
+      ]
+    },
+    "limitations": {
+      "title": "Limites techniques",
+      "items": [
+        "Les résultats sont arrondis à 4 décimales pour l'affichage ; le calcul lui-même garde la précision totale.",
+        "Des pourcentages au-delà de ±100 % sont valables (une augmentation peut dépasser 100 %) — l'outil ne les plafonne pas artificiellement."
+      ]
+    },
+    "faq": {
+      "title": "Questions fréquentes",
+      "items": [
+        {
+          "q": "Pourquoi l'outil refuse-t-il « pourcentage de 0 » ?",
+          "a": "Parce que diviser par zéro n'a pas de réponse mathématique. Au lieu d'afficher un résultat faux, l'outil explique le problème — c'est aussi le comportement honnête pour un devoir."
+        },
+        {
+          "q": "Les nombres décimaux sont-ils acceptés ?",
+          "a": "Oui, avec un point ou une virgule (12.5 ou 12,5). Les étapes affichent jusqu'à 4 décimales, le calcul est exact."
+        },
+        {
+          "q": "Puis-je copier les étapes de calcul ?",
+          "a": "Oui — le bouton copier copie le calcul complet étape par étape, prêt à coller dans un devoir ou un rapport."
+        }
+      ]
+    },
+    "ui": {
+      "modeLabel": "Mode de calcul",
+      "modes": {
+        "of": "X % de N",
+        "between": "A représente quel % de B",
+        "increase": "Augmentation de A à B",
+        "decrease": "Diminution de A à B",
+        "change": "Variation entre A et B"
+      },
+      "labels": {
+        "x": "Pourcentage (%)",
+        "n": "Nombre",
+        "a": "Valeur A",
+        "b": "Valeur B",
+        "from": "De (valeur initiale)",
+        "to": "À (valeur finale)"
+      },
+      "placeholder": "Saisissez vos nombres — le résultat et ses étapes apparaissent ici.",
+      "divideByZero": "Division par zéro : un pourcentage de 0 n'est pas défini. Choisissez une seconde valeur non nulle.",
+      "invalidInput": "Veuillez saisir des nombres valides."
+    }
+  },
+  "essayWordCounter": {
+    "metaTitle": "Compteur de mots pour dissertation — Objectif et progression",
+    "metaDescription": "Comptez les mots de votre dissertation, fixez un objectif et une fourchette min/max, et suivez votre progression en direct. Conçu pour les étudiants, 100 % local.",
+    "intro": "Un compteur de mots pensé pour les dissertations : définissez votre objectif de mots et la fourchette acceptée, puis suivez votre progression en écrivant — avec paragraphes, phrases et temps de lecture inclus.",
+    "guide": {
+      "title": "Comment utiliser le compteur de dissertation",
+      "steps": [
+        "Définissez votre objectif de mots et la fourchette minimum/maximum acceptée par votre consigne.",
+        "Collez ou rédigez votre dissertation dans la zone de texte.",
+        "Suivez la barre de progression et le nombre de mots restants ou en trop.",
+        "Copiez vos statistiques ou repartez de zéro en un clic."
+      ]
+    },
+    "howItWorks": {
+      "title": "Pensé pour l'écriture académique",
+      "body": "Le comptage suit les mêmes règles que les traitements de texte usuels (les mots apostrophés ou composés comptent pour un), donc le nombre affiché correspond à ce que verra votre correcteur. La barre de progression devient ambre en approchant de l'objectif et rouge au-delà, et l'indicateur de fourchette vous dit en un coup d'œil si vous êtes dans les bornes acceptées."
+    },
+    "examples": {
+      "title": "Exemples concrets",
+      "items": [
+        "Un devoir de 2 000 mots avec tolérance ±10 % : réglez la fourchette sur 1800-2200.",
+        "Un résumé de mémoire limité à 300 mots.",
+        "Une lettre de motivation plafonnée à 4 000 caractères.",
+        "Vérifier qu'un paragraphe reste sous la consigne de 150 mots."
+      ]
+    },
+    "useCases": {
+      "title": "Dans quels cas l'utiliser",
+      "items": [
+        "Étudiants rédigeant des devoirs notés avec limites de mots.",
+        "Candidats rédigeant lettres de motivation et dossiers.",
+        "Auteurs respectant des consignes de soumission.",
+        "Locuteurs non natifs vérifiant les longueurs exigées."
+      ]
+    },
+    "limitations": {
+      "title": "Limites techniques",
+      "items": [
+        "Les institutions comptent parfois les mots légèrement différemment (notes de bas de page, citations, chiffres) ; vérifiez les règles de votre cours.",
+        "L'estimation de temps de lecture suppose 200 mots par minute."
+      ]
+    },
+    "faq": {
+      "title": "Questions fréquentes",
+      "items": [
+        {
+          "q": "Mon comptage correspondra-t-il au logiciel de mon université ?",
+          "a": "Le compteur suit la convention standard des traitements de texte (apostrophes et traits d'union gardent les mots assemblés), ce qui correspond à Word et Google Docs dans la plupart des cas. Gardez une petite marge pour les cas limites."
+        },
+        {
+          "q": "Puis-je suivre une consigne du type « 1500 mots ± 10 % » ?",
+          "a": "Oui : réglez l'objectif sur 1500 et la fourchette min/max sur 1350-1650. L'indicateur ne devient vert que si vous êtes dans la fourchette."
+        },
+        {
+          "q": "Ma dissertation est-elle envoyée quelque part ?",
+          "a": "Non — le comptage se fait dans votre navigateur. Votre brouillon ne quitte jamais votre appareil."
+        }
+      ]
+    },
+    "ui": {
+      "goalLabel": "Objectif de mots",
+      "minLabel": "Minimum",
+      "maxLabel": "Maximum",
+      "placeholder": "Rédigez ou collez votre dissertation ici…",
+      "words": "Mots",
+      "sentences": "Phrases",
+      "paragraphs": "Paragraphes",
+      "readingTime": "Temps de lecture",
+      "goal": "Objectif",
+      "range": "Fourchette",
+      "remaining": "{count, plural, one {# mot restant} other {# mots restants}}",
+      "over": "{count, plural, one {# mot au-dessus de l'objectif} other {# mots au-dessus de l'objectif}}",
+      "reached": "Objectif atteint !",
+      "withinRange": "Dans la fourchette",
+      "rangeLabel": "Fourchette : {min}–{max}",
+      "progressLabel": "Progression vers l'objectif",
+      "rangeHint": "L'indicateur n'est vert que si votre nombre de mots est dans votre fourchette min/max."
+    }
+  },
+  "citationGenerator": {
+    "metaTitle": "Générateur de citations — APA et MLA, gratuit",
+    "metaDescription": "Générez des références APA 7 et MLA 9 pour livres, articles et sites web à partir des informations que vous fournissez. Aucune donnée inventée — vérifiez toujours.",
+    "intro": "Construisez des références APA ou MLA propres pour des livres, articles et sites web. Vous fournissez les informations réelles, l'outil les met en forme — et n'invente jamais une information manquante.",
+    "guide": {
+      "title": "Comment générer une citation",
+      "steps": [
+        "Choisissez le type de source : livre, article ou site web.",
+        "Choisissez le style : APA (7e édition) ou MLA (9e édition).",
+        "Remplissez les champs — ceux marqués * sont requis, les autres facultatifs.",
+        "La référence formatée apparaît en temps réel ; copiez-la en un clic."
+      ]
+    },
+    "howItWorks": {
+      "title": "Une mise en forme honnête",
+      "body": "L'outil applique les conventions officielles de chaque style : parenthèses et position de l'année en APA, guillemets et ordre des éléments en MLA. Les champs facultatifs absents (URL, date de consultation) n'apparaissent simplement pas ; un champ obligatoire vide bloque la génération avec un message explicite au lieu de produire une référence cassée."
+    },
+    "examples": {
+      "title": "Exemples concrets",
+      "items": [
+        "Citer un chapitre de manuel en APA pour un travail de psychologie.",
+        "Référencer un article de presse en MLA pour une dissertation de lettres.",
+        "Citer un site web avec date de consultation pour un rapport.",
+        "Construire une entrée de bibliographie depuis la page d'un article."
+      ]
+    },
+    "useCases": {
+      "title": "Dans quels cas l'utiliser",
+      "items": [
+        "Étudiants rédigeant dissertations et travaux de recherche.",
+        "Auteurs préparant une bibliographie.",
+        "Journalistes citant leurs sources.",
+        "Toute personne formatant une référence sans logiciel bibliographique."
+      ]
+    },
+    "limitations": {
+      "title": "Limites techniques",
+      "items": [
+        "Les établissements et revues appliquent parfois des variantes locales : vérifiez toujours la référence générée par rapport au guide officiel.",
+        "L'outil met en forme les informations fournies ; il ne cherche pas dans des bases de données et ne vérifie pas l'existence de la source."
+      ]
+    },
+    "faq": {
+      "title": "Questions fréquentes",
+      "items": [
+        {
+          "q": "L'outil invente-t-il des informations manquantes ?",
+          "a": "Jamais. Les champs facultatifs absents sont simplement omis, et un champ obligatoire vide bloque la génération. Une citation ne contient que ce que vous avez fourni."
+        },
+        {
+          "q": "Quelles différences entre APA et MLA ?",
+          "a": "APA place l'année juste après l'auteur et est courant en sciences humaines ; MLA est la norme en littérature et utilise des guillemets autour des titres avec un ordre d'éléments différent."
+        },
+        {
+          "q": "La référence générée est-elle garantie correcte ?",
+          "a": "L'outil suit les conventions APA 7 et MLA 9 pour les cas courants, mais des variantes locales existent selon les établissements. Vérifiez toujours par rapport au guide officiel — le rappel est là exprès."
+        }
+      ]
+    },
+    "ui": {
+      "typeLabel": "Type de source",
+      "styleLabel": "Style",
+      "types": {
+        "book": "Livre",
+        "article": "Article",
+        "website": "Site web"
+      },
+      "fields": {
+        "author": "Auteur (Nom, Prénom)",
+        "year": "Année",
+        "title": "Titre",
+        "titlePlaceholder": "Titre de l'œuvre",
+        "publisher": "Éditeur",
+        "journal": "Nom de la revue",
+        "siteName": "Nom du site",
+        "containerPlaceholder": "ex. Presses Universitaires de France",
+        "articleDetails": "Volume (numéro), pages",
+        "url": "URL",
+        "accessDate": "Date de consultation",
+        "author_short": "auteur"
+      },
+      "resultLabel": "Référence {style}",
+      "copyHint": "Collez-la dans votre document et vérifiez l'italique après collage.",
+      "missingFields": "Pour générer la référence, complétez : {fields}.",
+      "verifyDisclaimer": "Les citations générées doivent être vérifiées par rapport au guide de style officiel de votre établissement ou éditeur."
+    }
+  }
+}

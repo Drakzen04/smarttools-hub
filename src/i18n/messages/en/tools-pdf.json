@@ -1,0 +1,400 @@
+{
+  "mergePdf": {
+    "metaTitle": "Merge PDF — Combine PDF Files Online for Free",
+    "metaDescription": "Merge multiple PDF files into one document, right in your browser. Reorder, remove files and download the merged PDF. No upload, no watermark, free.",
+    "intro": "Combine several PDF files into a single document. Add your files, drag them into the order you want, and download the merged result — everything happens on your device.",
+    "guide": {
+      "title": "How to merge PDF files",
+      "steps": [
+        "Click the drop zone (or drag your PDF files onto it) to add them.",
+        "Reorder the list with the arrows; the final document follows this exact order.",
+        "Remove any file with the trash icon if you change your mind.",
+        "Click Merge — the combined PDF downloads immediately.",
+        "Password-protected files are rejected with a clear message; unlock them first."
+      ]
+    },
+    "howItWorks": {
+      "title": "How the merge works",
+      "body": "Each page of every document is copied into a new PDF built by your browser, preserving the pages' size, content and orientation. The files are never uploaded: the operation runs entirely on your device, using a PDF engine executed locally."
+    },
+    "examples": {
+      "title": "Practical examples",
+      "items": [
+        "Combining scanned pages into a single contract.",
+        "Merging a cover letter, a CV and certificates into one application file.",
+        "Grouping several invoices into a single monthly archive.",
+        "Assembling course handouts before sharing them with a class."
+      ]
+    },
+    "useCases": {
+      "title": "When to use it",
+      "items": [
+        "Administrative applications that require one single PDF.",
+        "Students assembling assignments and annexes.",
+        "Freelancers grouping quotes and supporting documents.",
+        "Anyone merging PDFs without wanting to upload confidential files."
+      ]
+    },
+    "limitations": {
+      "title": "Technical limits",
+      "items": [
+        "Up to 10 files at once and 50 MB per file, to keep the browser responsive.",
+        "Password-protected PDFs must be unlocked before merging.",
+        "Interactive elements such as form fields are flattened during the merge."
+      ]
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "q": "Are my PDFs uploaded to a server?",
+          "a": "No. The merge happens entirely in your browser, and the files never leave your device. You can even disconnect from the internet after the page loads."
+        },
+        {
+          "q": "Can I change the order of the files?",
+          "a": "Yes, use the up and down arrows next to each file. The merged document follows exactly the order shown in the list."
+        },
+        {
+          "q": "What happens with protected PDFs?",
+          "a": "They are detected and rejected with an explicit message, because a protected document cannot legally be processed without its password."
+        },
+        {
+          "q": "Is there a watermark or a limit?",
+          "a": "No watermark, no daily quota: the merged PDF is exactly what your files contain, and the tool stays free."
+        }
+      ]
+    },
+    "ui": {
+      "fileList": "{count, plural, one {# file selected} other {# files selected}}",
+      "pagesCount": "{count, plural, one {# page} other {# pages}}",
+      "mergeButton": "Merge PDFs",
+      "invalidOrProtected": "“{name}” could not be read: it is either corrupted or password-protected.",
+      "mergedOk": "Merged PDF created ({size}).",
+      "downloadStarted": "Your download has started automatically.",
+      "orderNote": "Pages appear in the order of the list above."
+    }
+  },
+  "compressPdf": {
+    "metaTitle": "Compress PDF — Reduce PDF File Size Online",
+    "metaDescription": "Shrink PDF file size in your browser: lossless optimization or strong compression with selectable quality. Honest results — we tell you when no reduction is possible.",
+    "intro": "Reduce the size of your PDF files directly in the browser. Choose a lossless optimization or a stronger compression level, and get an honest report of what was actually achieved.",
+    "guide": {
+      "title": "How to compress a PDF",
+      "steps": [
+        "Import your PDF with the drop zone.",
+        "Choose a compression level: lossless re-save, or strong (150/96 DPI) which rasterizes pages.",
+        "Click Compress and wait for the process to finish — progress is displayed per page.",
+        "Read the result: sizes before and after, and the reduction percentage.",
+        "Download the compressed file — or the original if no reduction was possible."
+      ]
+    },
+    "howItWorks": {
+      "title": "Two levels, honest reporting",
+      "body": "Lossless optimization re-saves the document with modern compression without touching content: gains are real but modest. Strong compression renders each page as an optimized image at 150 or 96 DPI, which typically shrinks image-heavy documents a lot but loses text selectivity. The result is never faked: if the file did not get smaller, the tool says so and keeps your original intact."
+    },
+    "examples": {
+      "title": "Practical examples",
+      "items": [
+        "Shrinking a scanned document below an email attachment limit.",
+        "Reducing a portfolio or photo-heavy report before uploading it to a form.",
+        "Optimizing a PDF for a website that caps file size.",
+        "Preparing university applications that accept a maximum file size."
+      ]
+    },
+    "useCases": {
+      "title": "When to use it",
+      "items": [
+        "Offices working around email attachment limits.",
+        "Students and researchers submitting portals with size caps.",
+        "Anyone sharing scanned documents.",
+        "Webmasters optimizing downloadable resources."
+      ]
+    },
+    "limitations": {
+      "title": "Technical limits",
+      "items": [
+        "Compression possibilities depend entirely on the content: an already-optimized PDF may not shrink further — and you will be told honestly.",
+        "Strong compression converts pages to images: text is no longer selectable and quality is reduced.",
+        "Files up to 50 MB and 200 pages are supported; beyond that the browser may struggle."
+      ]
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "q": "Will my PDF always get smaller?",
+          "a": "No, and we will never pretend it did. If the file is already optimized, the tool reports \"no reduction possible\" and offers your original file back untouched."
+        },
+        {
+          "q": "What is the difference between lossless and strong?",
+          "a": "Lossless re-packs the existing content — text stays selectable, but gains are usually small. Strong re-renders pages as compressed images — much smaller for scans and photo-heavy files, but the text becomes an image."
+        },
+        {
+          "q": "Does compression affect quality?",
+          "a": "Lossless: no. Strong: yes, proportionally to the chosen DPI (150 keeps good readability, 96 is lighter). Use strong for scanned documents, lossless for text documents."
+        },
+        {
+          "q": "Is my file uploaded anywhere?",
+          "a": "Never. All compression happens in your browser; the file does not leave your device."
+        }
+      ]
+    },
+    "ui": {
+      "levelLabel": "Compression level",
+      "losslessTitle": "Lossless optimization",
+      "losslessDesc": "Re-saves the document with modern compression. Text stays selectable; gains are usually modest.",
+      "strong150Title": "Strong compression — 150 DPI",
+      "strong150Desc": "Re-renders each page as an optimized image. Best for scanned documents; good readability.",
+      "strong96Title": "Strong compression — 96 DPI",
+      "strong96Desc": "Maximum reduction. Pages become lighter images; readability is reduced on zoom.",
+      "compressButton": "Compress PDF",
+      "dependsOnContent": "The achievable reduction depends on the content of your document.",
+      "processingPage": "Processing page {page}/{total}…",
+      "reduced": "File reduced by {percent}%!",
+      "notReduced": "No reduction possible: your PDF is already well optimized. The original file is preserved.",
+      "downloadCompressed": "Download the compressed PDF",
+      "downloadOriginal": "Download the original file",
+      "resultNote": "The result reflects the real size of the generated file — no simulated compression.",
+      "rasterWarning": "This level re-renders every page as a JPEG image. As a result, text will no longer be selectable or searchable, links and clickable areas will stop working, and vector graphics will be flattened. Document properties and form fields are also lost. Choose the lossless level if you need to keep the text intact."
+    }
+  },
+  "pdfToImage": {
+    "metaTitle": "PDF to Image — Convert PDF Pages to PNG or JPG",
+    "metaDescription": "Convert PDF pages to PNG or JPG images in your browser: page previews, quality and resolution settings, single download or ZIP. Free, no upload.",
+    "intro": "Turn the pages of a PDF into PNG or JPG images. Preview each page, select exactly the ones you want, choose the resolution and quality, then download a single image or a ZIP archive.",
+    "guide": {
+      "title": "How to convert PDF pages to images",
+      "steps": [
+        "Import your PDF; every page appears as a preview thumbnail.",
+        "Click the pages you want to convert (or select them all with one click).",
+        "Choose the format (PNG for lossless, JPG for lighter files) and the quality.",
+        "Pick the resolution: 1x is screen size, higher values give sharper images.",
+        "Convert — a single image downloads directly, several pages come as a ZIP."
+      ]
+    },
+    "howItWorks": {
+      "title": "Rendering in your browser",
+      "body": "Each selected page is rendered by the same PDF engine browsers use to display documents, then converted to the image format you chose. Rendering happens at the exact resolution you request, and the whole process stays on your device."
+    },
+    "examples": {
+      "title": "Practical examples",
+      "items": [
+        "Extracting a page of a report to include in a presentation.",
+        "Turning a scanned form into images for a messaging app.",
+        "Creating PNG previews of a catalog's pages for a website.",
+        "Converting a signed document's pages for an upload portal that only accepts images."
+      ]
+    },
+    "useCases": {
+      "title": "When to use it",
+      "items": [
+        "Office workers extracting pages for slides and emails.",
+        "Students capturing diagrams from course PDFs.",
+        "Designers grabbing previews from documents.",
+        "Anyone needing JPG/PNG instead of PDF for a specific platform."
+      ]
+    },
+    "limitations": {
+      "title": "Technical limits",
+      "items": [
+        "Documents up to 200 pages and 50 MB are supported.",
+        "Very high resolutions multiply the file size — 2x or 3x are usually enough.",
+        "Password-protected PDFs cannot be processed."
+      ]
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "q": "Should I choose PNG or JPG?",
+          "a": "PNG is lossless and ideal for text, screenshots and diagrams. JPG produces much lighter files and suits photos or scanned pages. The quality slider applies to JPG only."
+        },
+        {
+          "q": "How do I convert all pages at once?",
+          "a": "Click \"Select all\" then convert — you will get a single ZIP archive containing one image per page."
+        },
+        {
+          "q": "What does 1x, 2x, 3x mean?",
+          "a": "It is the zoom level of the rendering. 1x matches the PDF's natural size (about 72 DPI); 2x and 3x double or triple the resolution for sharper images."
+        },
+        {
+          "q": "Does my document leave my computer?",
+          "a": "No. Rendering, conversion and even the ZIP creation happen locally in your browser."
+        }
+      ]
+    },
+    "ui": {
+      "pagesTotal": "{count, plural, one {# page} other {# pages}}",
+      "formatLabel": "Format",
+      "qualityLabel": "Quality (JPG)",
+      "scaleLabel": "Resolution",
+      "scale1x": "1x — normal",
+      "scale15x": "1.5x — sharp",
+      "scale2x": "2x — very sharp",
+      "scale3x": "3x — maximum",
+      "selectedCount": "{count, plural, one {# page selected} other {# pages selected}}",
+      "selectAll": "Select all",
+      "deselectAll": "Deselect all",
+      "convertButton": "Convert and download ({count, plural, one {# page} other {# pages}})",
+      "convertingPage": "Converting page {page}/{total}…"
+    }
+  },
+  "splitPdf": {
+    "metaTitle": "Split PDF — Extract PDF Pages Online",
+    "metaDescription": "Extract pages or page ranges from a PDF (e.g. 1-3, 5, 8-10) into a new document, directly in your browser. Free, no upload, no watermark.",
+    "intro": "Extract exactly the pages you need from a PDF. Type ranges like 1-3, 5 or 8-10, and download a new document containing only those pages.",
+    "guide": {
+      "title": "How to split a PDF",
+      "steps": [
+        "Import your PDF — the number of pages is displayed.",
+        "Type the pages to extract, using single pages (\"7\") and ranges (\"1-3\"), separated by commas.",
+        "The input is validated as you type: impossible pages are flagged immediately.",
+        "Click Extract, then download the new PDF."
+      ]
+    },
+    "howItWorks": {
+      "title": "Real extraction, not screenshots",
+      "body": "The pages you select are copied from the original document into a new PDF with their exact original quality, text and vectors. Nothing is re-rendered or recompressed: the extracted pages are pixel-identical to the source."
+    },
+    "examples": {
+      "title": "Practical examples",
+      "items": [
+        "Extracting pages 10-15 of a report to share just one section.",
+        "Separating a multi-page form into the pages you actually need.",
+        "Pulling a chapter out of a scanned book.",
+        "Creating a one-page excerpt of a long contract."
+      ]
+    },
+    "useCases": {
+      "title": "When to use it",
+      "items": [
+        "Office workers sending only relevant pages.",
+        "Students extracting exercises from a workbook.",
+        "Accountants separating invoices from a statement.",
+        "Anyone who needs pages 2 to 4 of a 40-page document."
+      ]
+    },
+    "limitations": {
+      "title": "Technical limits",
+      "items": [
+        "Documents up to 200 pages and 50 MB.",
+        "The tool extracts pages into one document; to split a PDF into several separate files, run it once per range.",
+        "Password-protected PDFs are rejected with an explicit message."
+      ]
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "q": "How do I write the pages I want?",
+          "a": "Single pages and ranges, separated by commas: \"1-3, 5, 8-10\". The order is normalized automatically and duplicates are ignored."
+        },
+        {
+          "q": "Can I get several separate PDFs at once?",
+          "a": "The current version produces one document per extraction. For several files, repeat the operation with each range — it is instantaneous."
+        },
+        {
+          "q": "Does the extraction lose quality?",
+          "a": "No. Pages are copied as-is from the original document, without re-rendering or recompression."
+        }
+      ]
+    },
+    "ui": {
+      "pagesTotal": "{count, plural, one {# page} other {# pages}}",
+      "rangesLabel": "Pages to extract",
+      "rangesPlaceholder": "e.g. 1-3, 5, 8-10",
+      "rangesHint": "Your document has {count, plural, one {# page} other {# pages}}. Separate pages and ranges with commas — each part becomes its own PDF.",
+      "previewCount": "{count, plural, one {# document} other {# documents}} will be created ({pages, plural, one {# page} other {# pages}} extracted in total).",
+      "errorPageNotFound": "This document does not have that many pages (maximum: {max}).",
+      "errorRange": "The start of a range must not exceed its end.",
+      "errorFormat": "Use numbers and ranges like \"1-3, 5\".",
+      "errorTooMany": "Too many documents requested ({max} maximum). Group your pages into fewer ranges.",
+      "extractButton": "Extract pages",
+      "extractedOk": "{count, plural, one {# PDF document was} other {# PDF documents were}} created successfully.",
+      "docPages": "{count, plural, one {# page} other {# pages}}",
+      "downloadDoc": "Download",
+      "downloadZip": "Download all {count} PDFs (ZIP)",
+      "downloadSplit": "Download the extracted PDF"
+    }
+  },
+  "rotatePdf": {
+    "metaTitle": "Rotate PDF — Turn PDF Pages 90, 180 or 270° Online",
+    "metaDescription": "Rotate all pages or selected pages of a PDF by 90°, 180° or 270°, with live page previews. Runs entirely in your browser, free, no upload.",
+    "intro": "Fix pages that are sideways or upside down: rotate every page — or just the ones you pick — by 90°, 180° or 270°, and download the corrected document.",
+    "guide": {
+      "title": "How to rotate a PDF",
+      "steps": [
+        "Import your PDF — thumbnails of every page are displayed.",
+        "Click the pages you want to rotate (by default, all pages are targeted).",
+        "Choose the angle (90°, 180° or 270°) and the mode: add to the current rotation or set an absolute angle.",
+        "Click Rotate; the thumbnails update to show the new orientations.",
+        "Download the rotated document when you are satisfied."
+      ]
+    },
+    "howItWorks": {
+      "title": "Rotations that stack correctly",
+      "body": "The rotation is stored in the document itself, exactly like desktop PDF editors do. Relative mode adds to the current angle (90° twice becomes 180°); absolute mode forces the chosen angle regardless of the starting point. The page content is untouched — only its orientation changes."
+    },
+    "examples": {
+      "title": "Practical examples",
+      "items": [
+        "Fixing scans that came out sideways.",
+        "Turning a landscape table into portrait for consistent reading.",
+        "Correcting one misoriented page in an otherwise perfect document.",
+        "Preparing a document for double-sided printing."
+      ]
+    },
+    "useCases": {
+      "title": "When to use it",
+      "items": [
+        "Anyone digitizing documents with a scanner or phone.",
+        "Offices fixing faxed or scanned pages.",
+        "Students correcting lecture handouts.",
+        "Printers preparing documents for binding."
+      ]
+    },
+    "limitations": {
+      "title": "Technical limits",
+      "items": [
+        "Documents up to 200 pages and 50 MB (preview grids are limited to 200 pages).",
+        "Rotation applies to whole pages; the content inside a scanned image cannot be turned separately.",
+        "Password-protected PDFs cannot be processed."
+      ]
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "q": "What if I rotate by mistake?",
+          "a": "Just apply the rotation again: a page turned 90° twice ends up at 180°. To come back to the original orientation, use absolute mode at 0°— or better, apply the opposite angle, then re-download."
+        },
+        {
+          "q": "Can I rotate only some pages?",
+          "a": "Yes, click the pages to target before rotating. Without a selection, the rotation applies to the entire document."
+        },
+        {
+          "q": "Is the quality affected?",
+          "a": "No. Rotation only changes the orientation metadata of each page; the content itself is copied without any recompression."
+        },
+        {
+          "q": "Does the tool keep the original file?",
+          "a": "Your original file is never modified on disk: the rotated version is a new download, and nothing is uploaded anywhere."
+        }
+      ]
+    },
+    "ui": {
+      "pagesTotal": "{count, plural, one {# page} other {# pages}}",
+      "angleLabel": "Rotation",
+      "modeLabel": "Mode",
+      "relative": "Add to current",
+      "absolute": "Absolute",
+      "selectedCount": "{count, plural, one {# page selected} other {# pages selected}}",
+      "selectAll": "Select all",
+      "deselectAll": "Deselect all",
+      "noSelectionNote": "Without a selection, the rotation applies to every page.",
+      "rotateButton": "Rotate",
+      "rotatedOk": "Rotation applied. Check the previews and download when ready.",
+      "downloadRotated": "Download the rotated PDF"
+    }
+  }
+}

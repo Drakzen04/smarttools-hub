@@ -1,0 +1,81 @@
+{
+  "qrCodeGenerator": {
+    "metaTitle": "QR Code Generator — Free PNG & SVG Download",
+    "metaDescription": "Create QR codes from text or URLs in your browser: custom size and colors, live preview, PNG and SVG download. No sign-up, no watermark, no upload.",
+    "intro": "Turn any text or URL into a QR code — choose the size, pick the colors, watch the live preview, and download it as PNG or SVG. No watermark, no account, nothing leaves your device.",
+    "guide": {
+      "title": "How to generate a QR code",
+      "steps": [
+        "Type or paste your text or URL in the input field.",
+        "Pick the size (256, 512 or 1024 pixels) and the colors.",
+        "The preview updates instantly as you type.",
+        "Download the QR code as PNG (for images) or SVG (for print and web)."
+      ]
+    },
+    "howItWorks": {
+      "title": "Reliable codes, generated locally",
+      "body": "The QR code is built by a battle-tested open-source library running inside your browser, with a medium (M) error-correction level — a good balance between density and scanability. URLs are detected and noted; any other text works too (Wi-Fi strings, phone numbers, plain messages). The SVG export is a vector image that stays sharp at any print size."
+    },
+    "examples": {
+      "title": "Practical examples",
+      "items": [
+        "Linking to your website from a flyer or business card.",
+        "Sharing a Wi-Fi network on a conference poster.",
+        "Encoding a phone number or a pre-filled SMS.",
+        "Adding a scannable link to a restaurant menu or packaging."
+      ]
+    },
+    "useCases": {
+      "title": "When to use it",
+      "items": [
+        "Small businesses printing marketing materials.",
+        "Event organizers putting links on tickets and posters.",
+        "Teachers sharing resources in classrooms.",
+        "Anyone needing a reliable QR code without watermarks."
+      ]
+    },
+    "limitations": {
+      "title": "Technical limits",
+      "items": [
+        "Up to 2,000 characters — beyond that, QR codes become too dense to scan reliably.",
+        "Very light foreground colors on very dark backgrounds can confuse some scanners; keep a strong contrast.",
+        "The tool encodes content; it cannot track scans (no analytics, no dynamic URLs)."
+      ]
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "q": "Are the generated QR codes free to use commercially?",
+          "a": "Yes. The codes contain no watermark, no expiration and no tracking: they are plain, standard QR codes that you fully own."
+        },
+        {
+          "q": "What is the difference between PNG and SVG?",
+          "a": "PNG is a fixed-size image, ideal for screens and documents. SVG is a vector format that stays perfectly sharp at any size — prefer it for large prints (banners, posters)."
+        },
+        {
+          "q": "Can I encode something other than a URL?",
+          "a": "Yes: any text up to 2,000 characters. Common examples include Wi-Fi configuration strings, phone numbers, vCards or plain messages."
+        },
+        {
+          "q": "Do the codes expire or track scans?",
+          "a": "No. These are static QR codes: the content is encoded directly in the image, with no intermediary service. They work forever and track nothing."
+        }
+      ]
+    },
+    "ui": {
+      "inputLabel": "Text or URL to encode",
+      "inputPlaceholder": "https://example.com",
+      "notUrlNote": "Note: this text is not a URL — the QR code will encode it as plain text.",
+      "tooLong": "Text too long: QR codes support up to 2,000 characters for reliable scanning.",
+      "sizeLabel": "Size",
+      "colorLabel": "Colors",
+      "darkColor": "Pattern",
+      "lightColor": "Background",
+      "presetsLabel": "Presets",
+      "qrAlt": "QR code preview",
+      "emptyPreview": "The QR code will appear here",
+      "svgNote": "The SVG file is a vector image: perfect for printing at any size."
+    }
+  }
+}

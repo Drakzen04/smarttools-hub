@@ -1,0 +1,47 @@
+{
+  "catalog": {
+    "title": "Tous les outils",
+    "subtitle": "20 outils en ligne gratuits — tout fonctionne localement dans votre navigateur",
+    "searchPlaceholder": "Rechercher par nom ou mot-clé…",
+    "filterAll": "Tous",
+    "resultsCount": "{count, plural, =0 {Aucun outil trouvé} one {# outil} other {# outils}}",
+    "noResults": "Aucun outil ne correspond à « {query} ». Essayez un autre mot-clé.",
+    "favoritesSection": "Vos favoris",
+    "recentSection": "Utilisés récemment",
+    "addFavorite": "Ajouter {tool} aux favoris",
+    "removeFavorite": "Retirer {tool} des favoris",
+    "toolCount": "{count, plural, one {# outil} other {# outils}}",
+    "categories": {
+      "text": {
+        "name": "Outils de texte",
+        "description": "Comptez, nettoyez, transformez et comparez n'importe quel texte, avec une prise en charge complète d'Unicode.",
+        "title": "Outils de texte",
+        "subtitle": "Comptez, nettoyez, transformez et comparez vos textes — instantanément et en toute confidentialité."
+      },
+      "pdf": {
+        "name": "Outils PDF",
+        "description": "Fusionnez, divisez, faites pivoter, compressez et convertissez des PDF sans les téléverser.",
+        "title": "Outils PDF",
+        "subtitle": "Fusionnez, divisez, faites pivoter, compressez et convertissez des PDF — sans les téléverser."
+      },
+      "images": {
+        "name": "Outils d'images",
+        "description": "Compressez, convertissez, redimensionnez et recadrez des images directement dans votre navigateur.",
+        "title": "Outils d'images",
+        "subtitle": "Compressez, convertissez, redimensionnez et recadrez des images directement dans votre navigateur."
+      },
+      "study": {
+        "name": "Outils pour les études",
+        "description": "Comptage de mots pour dissertations, calculs de pourcentage et citations APA/MLA.",
+        "title": "Outils pour les études",
+        "subtitle": "Tout ce dont les étudiants ont besoin : comptage de mots, pourcentages, citations."
+      },
+      "productivity": {
+        "name": "Productivité",
+        "description": "Des utilitaires pratiques au quotidien comme la génération de QR codes.",
+        "title": "Outils de productivité",
+        "subtitle": "Des utilitaires pratiques au quotidien qui vous font gagner du temps."
+      }
+    }
+  }
+}

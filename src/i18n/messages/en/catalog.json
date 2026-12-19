@@ -1,0 +1,47 @@
+{
+  "catalog": {
+    "title": "All tools",
+    "subtitle": "20 free online tools — everything runs locally in your browser",
+    "searchPlaceholder": "Search by name or keyword…",
+    "filterAll": "All",
+    "resultsCount": "{count, plural, =0 {No tool found} one {# tool} other {# tools}}",
+    "noResults": "No tool matches “{query}”. Try another keyword.",
+    "favoritesSection": "Your favorites",
+    "recentSection": "Recently used",
+    "addFavorite": "Add {tool} to favorites",
+    "removeFavorite": "Remove {tool} from favorites",
+    "toolCount": "{count, plural, one {# tool} other {# tools}}",
+    "categories": {
+      "text": {
+        "name": "Text Tools",
+        "description": "Count, clean, transform and compare any text, with full Unicode support.",
+        "title": "Text tools",
+        "subtitle": "Count, clean, transform and compare your texts — instantly and privately."
+      },
+      "pdf": {
+        "name": "PDF Tools",
+        "description": "Merge, split, rotate, compress and convert PDF documents without uploading them.",
+        "title": "PDF tools",
+        "subtitle": "Merge, split, rotate, compress and convert PDF documents — without uploading them."
+      },
+      "images": {
+        "name": "Image Tools",
+        "description": "Compress, convert, resize and crop images directly in your browser.",
+        "title": "Image tools",
+        "subtitle": "Compress, convert, resize and crop images directly in your browser."
+      },
+      "study": {
+        "name": "Study Tools",
+        "description": "Word counts for essays, percentage calculations and APA/MLA citations.",
+        "title": "Study tools",
+        "subtitle": "Everything students need: essay word counts, percentages, citations."
+      },
+      "productivity": {
+        "name": "Productivity Tools",
+        "description": "Practical everyday utilities like QR code generation.",
+        "title": "Productivity tools",
+        "subtitle": "Practical everyday utilities that save you time."
+      }
+    }
+  }
+}

@@ -1,0 +1,290 @@
+{
+  "imageCompressor": {
+    "metaTitle": "Compresseur d'images — JPG, PNG et WebP plus légers",
+    "metaDescription": "Compressez vos JPG, PNG et WebP dans votre navigateur avec comparaison avant/après. Résultats honnêtes : si aucune réduction n'est possible, nous vous le disons.",
+    "intro": "Allégez vos images sans qu'elles quittent votre appareil. Choisissez un niveau de compression, comparez l'avant et l'après, et téléchargez la version allégée — ou conservez l'original s'il est déjà optimal.",
+    "guide": {
+      "title": "Comment compresser une image",
+      "steps": [
+        "Importez un fichier JPG, PNG ou WebP (jusqu'à 25 Mo).",
+        "Réglez le niveau de compression avec le curseur — le résultat se met à jour instantanément.",
+        "Comparez les deux images et les deux tailles côte à côte.",
+        "Téléchargez l'image compressée, ou l'original si aucune réduction n'a été obtenue."
+      ]
+    },
+    "howItWorks": {
+      "title": "Réencodage sur votre appareil",
+      "body": "L'image est décodée puis réencodée au niveau de qualité choisi par votre propre navigateur, dans un worker en arrière-plan pour que la page ne gèle jamais. Les PNG conservent leur transparence ; les JPG et WebP sont réencodés avec la qualité choisie. La réduction affichée est toujours la différence réelle entre les tailles réelles des fichiers."
+    },
+    "examples": {
+      "title": "Exemples concrets",
+      "items": [
+        "Faire passer une photo sous la limite de pièce jointe d'un e-mail ou d'une messagerie.",
+        "Réduire le poids d'images avant un téléversement sur un site ou un CMS.",
+        "Préparer des photos pour un formulaire qui plafonne la taille.",
+        "Alléger des captures d'écran pour de la documentation."
+      ]
+    },
+    "useCases": {
+      "title": "Dans quels cas l'utiliser",
+      "items": [
+        "Gestionnaires de sites et blogs optimisant le poids des pages.",
+        "Étudiants compressant des images pour des rendus.",
+        "Indépendants envoyant des visuels à des clients.",
+        "Toute personne partageant des photos sur connexions limitées."
+      ]
+    },
+    "limitations": {
+      "title": "Limites techniques",
+      "items": [
+        "Une image déjà optimisée ne pourra sans doute pas être réduite davantage — on vous le dira honnêtement et l'original sera préservé.",
+        "La compression JPEG et WebP est avec perte : une qualité trop basse produit des artefacts visibles. 60-80 % est généralement le bon compromis.",
+        "Les PNG conservent leur transparence mais se compressent en général moins que des photos en JPG/WebP."
+      ]
+    },
+    "faq": {
+      "title": "Questions fréquentes",
+      "items": [
+        {
+          "q": "L'image perd-elle en qualité ?",
+          "a": "JPG et WebP utilisent une compression avec perte : sous environ 80 %, la perte devient perceptible à l'œil nu. Testez différents niveaux et jugez avec la comparaison en direct."
+        },
+        {
+          "q": "L'outil conserve-t-il la transparence des PNG ?",
+          "a": "Oui. Les images PNG sont réencodées en PNG : les zones transparentes restent transparentes."
+        },
+        {
+          "q": "Pourquoi mon image n'a-t-elle pas rétréci ?",
+          "a": "Si la source est déjà bien optimisée, le réencodage ne peut pas inventer un gain. L'outil le signale honnêtement au lieu de faire semblant, et vous propose votre fichier original."
+        }
+      ]
+    },
+    "ui": {
+      "qualityLabel": "Niveau de compression",
+      "qualityHint": "Plus haut = meilleure qualité et fichier plus lourd. Plus bas = fichier plus léger.",
+      "compressButton": "Compresser l'image",
+      "before": "Avant",
+      "after": "Après",
+      "beforeAlt": "Image originale",
+      "afterAlt": "Image compressée",
+      "notSmaller": "Aucune réduction possible : cette image est déjà bien optimisée. Le fichier original est conservé pour le téléchargement.",
+      "downloadCompressed": "Télécharger l'image compressée",
+      "downloadOriginal": "Télécharger l'image originale"
+    }
+  },
+  "imageConverter": {
+    "metaTitle": "Convertisseur d'images — JPG, PNG et WebP en ligne",
+    "metaDescription": "Convertissez vos images entre JPG, PNG et WebP dans votre navigateur, avec contrôle de la qualité et avertissement sur la transparence. Gratuit, sans téléversement.",
+    "intro": "Convertissez vos images entre les trois formats du web moderne, avec contrôle de la qualité et un avertissement clair quand une conversion aplatirait la transparence.",
+    "guide": {
+      "title": "Comment convertir une image",
+      "steps": [
+        "Importez un fichier JPG, PNG ou WebP.",
+        "Choisissez le format de sortie : JPG, PNG ou WebP.",
+        "Ajustez la qualité si le format cible est JPG ou WebP.",
+        "Convertissez, prévisualisez le résultat, puis téléchargez-le."
+      ]
+    },
+    "howItWorks": {
+      "title": "Format par format",
+      "body": "PNG est sans perte et gère la transparence — parfait pour les logos et captures. JPG est plus léger, idéal pour les photos, mais ne stocke pas la transparence. WebP offre le meilleur des deux : des fichiers plus petits avec une qualité proche du JPG et le support de la transparence. L'outil décode votre image et la réencode au format choisi, entièrement sur votre appareil."
+    },
+    "examples": {
+      "title": "Exemples concrets",
+      "items": [
+        "Convertir une capture d'écran en JPG pour une pièce jointe.",
+        "Transformer une photo en WebP pour alléger un site.",
+        "Convertir un logo PNG en WebP en conservant la transparence.",
+        "Préparer des images pour une plateforme qui n'accepte que le JPG."
+      ]
+    },
+    "useCases": {
+      "title": "Dans quels cas l'utiliser",
+      "items": [
+        "Webmasters optimisant leurs ressources.",
+        "Créateurs de contenu préparant des images pour plusieurs plateformes.",
+        "Bureaux respectant des exigences de format.",
+        "Toute personne voulant un autre format sans installer de logiciel."
+      ]
+    },
+    "limitations": {
+      "title": "Limites techniques",
+      "items": [
+        "La conversion vers le JPG aplatit la transparence sur fond blanc — l'outil vous prévient avant.",
+        "Convertir un JPG avec perte en PNG ne restaure pas la qualité perdue : le fichier est simplement plus lourd.",
+        "Fichiers jusqu'à 25 Mo pris en charge."
+      ]
+    },
+    "faq": {
+      "title": "Questions fréquentes",
+      "items": [
+        {
+          "q": "Quel format choisir ?",
+          "a": "Photos : WebP (plus léger) ou JPG. Images avec transparence ou bords nets (logos, captures, schémas) : PNG ou WebP. Plateformes ignorant les formats modernes : JPG."
+        },
+        {
+          "q": "Mon PNG transparent conserve-t-il sa transparence ?",
+          "a": "En PNG ou WebP : oui. En JPG : impossible — le format ne le permet pas ; l'outil vous avertit explicitement et les zones transparentes deviendront blanches."
+        },
+        {
+          "q": "La conversion réduit-elle la qualité ?",
+          "a": "La conversion PNG est sans perte. JPG et WebP utilisent le curseur de qualité — à 90 %, la différence est invisible pour la plupart des photos."
+        }
+      ]
+    },
+    "ui": {
+      "sourceIs": "Source : {name} ({size})",
+      "formatLabel": "Format de sortie",
+      "qualityLabel": "Qualité",
+      "flattenWarning": "Attention : le JPG ne stocke pas la transparence. Les zones transparentes de votre image seront remplacées par un fond blanc.",
+      "convertButton": "Convertir l'image",
+      "resultAlt": "Résultat de la conversion",
+      "download": "Télécharger le fichier {format}"
+    }
+  },
+  "imageResizer": {
+    "metaTitle": "Redimensionner une image — Changer les dimensions en pixels",
+    "metaDescription": "Redimensionnez vos images en pixels directement dans votre navigateur, avec verrouillage des proportions pour éviter toute déformation. JPG, PNG, WebP.",
+    "intro": "Modifiez les dimensions en pixels de vos images, avec un verrou de proportions qui empêche toute déformation involontaire, et téléchargez le résultat redimensionné.",
+    "guide": {
+      "title": "Comment redimensionner une image",
+      "steps": [
+        "Importez une image JPG, PNG ou WebP — ses dimensions actuelles s'affichent.",
+        "Saisissez la nouvelle largeur et/ou hauteur en pixels.",
+        "Gardez l'icône de verrou activée pour préserver les proportions, ou désactivez-la pour des dimensions libres.",
+        "Redimensionnez, vérifiez l'aperçu, puis téléchargez l'image."
+      ]
+    },
+    "howItWorks": {
+      "title": "Des dimensions en pixels précises",
+      "body": "L'image est rééchantillonnée aux dimensions en pixels exactes que vous saisissez, avec une interpolation de haute qualité. Verrou activé, changer un côté ajuste automatiquement l'autre pour conserver les proportions d'origine — la cause la plus fréquente de photos déformées devient impossible."
+    },
+    "examples": {
+      "title": "Exemples concrets",
+      "items": [
+        "Réduire une photo de 4000 px à 1200 px pour un site web.",
+        "Préparer une image 1080×1080 pour une publication.",
+        "Fabriquer une vignette de 300 px de large.",
+        "Respecter les dimensions exigées par un formulaire de téléversement."
+      ]
+    },
+    "useCases": {
+      "title": "Dans quels cas l'utiliser",
+      "items": [
+        "Blogueurs et webmasters normalisant les tailles d'images.",
+        "Community managers respectant les dimensions des plateformes.",
+        "Étudiants préparant des figures pour un rapport.",
+        "Toute personne redimensionnant sans installer de logiciel."
+      ]
+    },
+    "limitations": {
+      "title": "Limites techniques",
+      "items": [
+        "Agrandir au-delà de la résolution d'origine réduit la netteté — une petite image étirée à 3000 px sera floue.",
+        "Dimensions jusqu'à 10 000 px par côté prises en charge.",
+        "Fichiers jusqu'à 25 Mo."
+      ]
+    },
+    "faq": {
+      "title": "Questions fréquentes",
+      "items": [
+        {
+          "q": "Comment éviter que mon image soit déformée ?",
+          "a": "Laissez l'icône de lien active (par défaut) : largeur et hauteur restent proportionnelles à l'original. Désactivez-la uniquement si vous voulez volontairement des proportions différentes."
+        },
+        {
+          "q": "Puis-je agrandir une petite image ?",
+          "a": "Vous pouvez saisir des dimensions supérieures, mais aucun outil ne peut inventer les détails manquants : le résultat sera lissé ou flou. Le redimensionnement fonctionne mieux en réduction."
+        },
+        {
+          "q": "Le redimensionnement affecte-t-il la qualité ?",
+          "a": "La réduction conserve une excellente qualité. La sortie utilise le même format que la source (un PNG reste en PNG) avec une recompression minimale."
+        }
+      ]
+    },
+    "ui": {
+      "originalSize": "Original : {width}×{height} px · {size}",
+      "width": "Largeur (px)",
+      "height": "Hauteur (px)",
+      "lockOn": "Proportions verrouillées — cliquer pour déverrouiller",
+      "lockOff": "Proportions déverrouillées — cliquer pour verrouiller",
+      "resetSize": "Réinitialiser",
+      "resizeButton": "Redimensionner l'image",
+      "resultAlt": "Image redimensionnée",
+      "download": "Télécharger l'image redimensionnée"
+    }
+  },
+  "imageCropper": {
+    "metaTitle": "Recadrer une image — Outil de crop en ligne avec ratios",
+    "metaDescription": "Recadrez vos images dans le navigateur : sélection déplaçable, ratios prédéfinis (1:1, 4:3, 16:9, 3:2), aperçu en direct et téléchargement. Tactile inclus.",
+    "intro": "Sélectionnez la zone de votre image à conserver, déplacez-la et redimensionnez-la à la souris ou au doigt, utilisez un ratio prédéfini pour un cadre précis, et téléchargez le résultat recadré.",
+    "guide": {
+      "title": "Comment recadrer une image",
+      "steps": [
+        "Importez une image JPG, PNG ou WebP.",
+        "Choisissez un ratio (1:1, 4:3, 16:9, 3:2) ou restez en mode libre.",
+        "Glissez le cadre de sélection sur la zone à conserver ; ses poignées le redimensionnent.",
+        "Ajustez avec les flèches du clavier si besoin — puis recadrez et téléchargez."
+      ]
+    },
+    "howItWorks": {
+      "title": "Compatible tactile et clavier",
+      "body": "La sélection utilise les événements de pointeur standards : elle fonctionne identiquement à la souris, au trackpad ou au doigt sur tablette et téléphone. Les dimensions en pixels de la zone sélectionnée s'affichent en direct. Le recadrage extrait les pixels exacts choisis — aucune recompression de la zone non sélectionnée, aucune perte au-delà du format de sortie."
+    },
+    "examples": {
+      "title": "Exemples concrets",
+      "items": [
+        "Couper une version carrée 1:1 d'un portrait pour un avatar.",
+        "Cadrer une bannière 16:9 depuis une capture d'écran large.",
+        "Retirer les bords d'une page numérisée.",
+        "Préparer une photo 4:3 pour un format papier."
+      ]
+    },
+    "useCases": {
+      "title": "Dans quels cas l'utiliser",
+      "items": [
+        "Community managers produisant des visuels par format.",
+        "Photographes faisant des recadrages rapides sans éditeur.",
+        "Étudiants extrayant des figures de captures d'écran.",
+        "Toute personne voulant un recadrage propre sur téléphone ou tablette."
+      ]
+    },
+    "limitations": {
+      "title": "Limites techniques",
+      "items": [
+        "La sélection minimale est de 16 pixels — suffisant pour tout usage réel.",
+        "Recadrer à un ratio puis agrandir ensuite réduit la qualité : choisissez des dimensions généreuses.",
+        "Fichiers jusqu'à 25 Mo et 12 000 px par côté."
+      ]
+    },
+    "faq": {
+      "title": "Questions fréquentes",
+      "items": [
+        {
+          "q": "Cela fonctionne-t-il sur téléphone ou tablette ?",
+          "a": "Oui. La sélection répond au toucher (glissement et poignées), exactement comme à la souris, et l'interface s'adapte aux petits écrans."
+        },
+        {
+          "q": "Puis-je déplacer la sélection après l'avoir dessinée ?",
+          "a": "Oui — glissez à l'intérieur du cadre pour le déplacer, utilisez les poignées d'angle pour le redimensionner, ou déplacez-le avec les flèches du clavier."
+        },
+        {
+          "q": "Quelle différence avec le redimensionnement ?",
+          "a": "Le recadrage supprime des parties de l'image et conserve les pixels sélectionnés à leur qualité d'origine. Le redimensionnement conserve tout mais modifie les dimensions en pixels de l'image entière."
+        }
+      ]
+    },
+    "ui": {
+      "ratioLabel": "Ratio",
+      "ratioFree": "Libre",
+      "newSelection": "Nouvelle sélection",
+      "imageAlt": "Image à recadrer",
+      "selectionLabel": "Sélection de recadrage",
+      "dragHint": "Glissez à l'intérieur pour déplacer, utilisez les poignées pour redimensionner.",
+      "cropButton": "Recadrer l'image",
+      "result": "Résultat recadré",
+      "resultAlt": "Image recadrée",
+      "download": "Télécharger l'image recadrée"
+    }
+  }
+}

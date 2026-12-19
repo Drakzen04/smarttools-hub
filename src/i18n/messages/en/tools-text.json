@@ -1,0 +1,540 @@
+{
+  "wordCounter": {
+    "metaTitle": "Word Counter — Count Words, Characters & Sentences Instantly",
+    "metaDescription": "Free online word counter with live statistics: words, characters, sentences, paragraphs, lines, reading and speaking time. Nothing leaves your browser.",
+    "intro": "Paste or type any text and get the complete word, character, sentence and paragraph count in real time, plus an estimate of the reading and speaking duration.",
+    "guide": {
+      "title": "How to use the Word Counter",
+      "steps": [
+        "Paste your text into the box above, or start typing directly.",
+        "The statistics update instantly as you write — no button to press.",
+        "Check the details you need: words, characters (with and without spaces), sentences, paragraphs and lines.",
+        "Use the estimated reading and speaking times to size a speech or a blog post.",
+        "Copy the full statistics or reset the text with one click."
+      ]
+    },
+    "howItWorks": {
+      "title": "How the counting works",
+      "body": "Words are detected using Unicode rules that recognize English, French and other languages, including accents, apostrophes and hyphenated words. Characters are counted by real characters, not bytes: an emoji counts as one, exactly as it appears. Reading time assumes 200 words per minute and speaking time 130 words per minute, the most commonly used averages. Everything is computed in your browser the moment you type."
+    },
+    "examples": {
+      "title": "Practical examples",
+      "items": [
+        "Checking that a tweet stays under 280 characters or a meta description under 160.",
+        "Making sure an essay reaches the minimum word count required by a teacher.",
+        "Preparing a 5-minute speech and staying close to about 650 words.",
+        "Respecting a submission guideline such as “250 words maximum”."
+      ]
+    },
+    "useCases": {
+      "title": "When to use it",
+      "items": [
+        "Students writing essays, abstracts or applications with word limits.",
+        "Writers and journalists tracking the length of an article.",
+        "Speakers preparing a talk or a podcast script.",
+        "Translators measuring the volume of a source text.",
+        "Anyone who needs reliable numbers without uploading their text anywhere."
+      ]
+    },
+    "limitations": {
+      "title": "Technical limits",
+      "items": [
+        "Institutions may count words differently (for example hyphenated words or numbers); check the rules that apply to your work.",
+        "Reading and speaking times are estimates based on average speeds, not predictions.",
+        "Very large texts are processed without upload but are limited to 2 million characters."
+      ]
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "q": "Is my text sent to a server?",
+          "a": "No. The counting happens entirely in your browser, on your device. Your text is never transmitted, stored or read by anyone else."
+        },
+        {
+          "q": "How are words counted?",
+          "a": "A word is a sequence of letters or numbers, including accents and internal apostrophes or hyphens: \"l'été\" and \"rendez-vous\" each count as one word, which matches the convention used by common word processors."
+        },
+        {
+          "q": "Does an emoji count as one or two characters?",
+          "a": "One. The counter measures real characters (Unicode code points), so an emoji such as 👍 counts as a single character, even though it occupies two bytes internally."
+        },
+        {
+          "q": "What reading speed is used for the estimated time?",
+          "a": "200 words per minute for silent reading and 130 words per minute for speaking, which are the most widely used averages. Your own pace may differ."
+        }
+      ]
+    },
+    "ui": {
+      "placeholder": "Type or paste your text here — the statistics update as you write…",
+      "stats": {
+        "words": "Words",
+        "characters": "Characters",
+        "charactersNoSpaces": "No spaces",
+        "sentences": "Sentences",
+        "paragraphs": "Paragraphs",
+        "lines": "Lines",
+        "readingTime": "Estimated reading time",
+        "speakingTime": "Estimated speaking time"
+      }
+    }
+  },
+  "characterCounter": {
+    "metaTitle": "Character Counter — Free Online Character Count Tool",
+    "metaDescription": "Count characters with or without spaces, letters, digits and punctuation — with custom limits and a progress bar. Free, instant and 100% local.",
+    "intro": "Get a precise character count for any text — with or without spaces — along with letters, digits and punctuation, and track your progress against any custom limit.",
+    "guide": {
+      "title": "How to use the Character Counter",
+      "steps": [
+        "Paste your text into the input area.",
+        "Read the live counts: total characters, without spaces, letters, digits and punctuation.",
+        "Pick a preset limit (140, 160, 280…) or enter your own to track progress.",
+        "Watch the progress bar turn red as you exceed the limit.",
+        "Copy the complete report when you are done."
+      ]
+    },
+    "howItWorks": {
+      "title": "Unicode done right",
+      "body": "Characters are counted as real characters (code points), not internal bytes: an accented letter such as é counts as one, and so does an emoji. Letters, digits and punctuation are detected with Unicode categories, so it works identically for English, French, Spanish and hundreds of other scripts."
+    },
+    "examples": {
+      "title": "Practical examples",
+      "items": [
+        "Keeping a tweet under 280 characters, title under 70 or meta description under 160.",
+        "Respecting SMS length limits before sending a campaign.",
+        "Filling in forms that accept a maximum number of characters.",
+        "Checking that a username, bio or product description fits a platform's rules."
+      ]
+    },
+    "useCases": {
+      "title": "When to use it",
+      "items": [
+        "Social media managers writing within strict limits.",
+        "SEO specialists optimizing titles and meta descriptions.",
+        "Developers validating input lengths before submitting a form.",
+        "Anyone filling character-limited fields on an official website."
+      ]
+    },
+    "limitations": {
+      "title": "Technical limits",
+      "items": [
+        "Platforms sometimes count differently (bytes instead of characters); if a limit is strict, keep a small margin.",
+        "Very long texts up to 2 million characters are supported locally."
+      ]
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "q": "Why does another tool show a different character count?",
+          "a": "Most often because the other tool counts bytes (an emoji = 2 or more) or measures UTF-16 units. This counter measures real characters, which is what virtually all modern platforms use."
+        },
+        {
+          "q": "Can I set my own limit?",
+          "a": "Yes. Choose one of the presets or type any custom limit; the progress bar and the over-limit indicator follow your choice."
+        },
+        {
+          "q": "Are accented characters counted correctly?",
+          "a": "Yes. é, à, ü, ñ and every other accented letter count as exactly one character, and the letter count includes them."
+        }
+      ]
+    },
+    "ui": {
+      "placeholder": "Type or paste your text to count its characters…",
+      "characters": "Characters",
+      "noSpaces": "No spaces",
+      "letters": "Letters",
+      "digits": "Digits",
+      "punctuation": "Punctuation",
+      "limitLabel": "Limit to track",
+      "customLimit": "Custom",
+      "progressLabel": "Progress toward the limit",
+      "overLimit": "{count, plural, one {# character over the limit} other {# characters over the limit}}",
+      "report": {
+        "characters": "Characters (with spaces)",
+        "noSpaces": "Characters (no spaces)",
+        "letters": "Letters",
+        "digits": "Digits",
+        "punctuation": "Punctuation",
+        "limit": "Limit"
+      }
+    }
+  },
+  "caseConverter": {
+    "metaTitle": "Case Converter — UPPERCASE, lowercase, Title Case & More",
+    "metaDescription": "Convert text to UPPERCASE, lowercase, Title Case, Sentence case, Capitalized or iNVERSE cASE. Handles accents and French apostrophes. Free and local.",
+    "intro": "Transform any text between six letter-case styles — UPPERCASE, lowercase, Title Case, Sentence case, Capitalize Each Word and Inverse Case — with correct handling of accents and apostrophes.",
+    "guide": {
+      "title": "How to use the Case Converter",
+      "steps": [
+        "Paste your text into the input box.",
+        "Click one of the six transformation buttons.",
+        "The result appears immediately below; you can chain transformations on the result.",
+        "Copy the result or download it as a .txt file.",
+        "Use Undo to go back to the original text, or Reset to clear everything."
+      ]
+    },
+    "howItWorks": {
+      "title": "Linguistic rules, not just letters",
+      "body": "Title Case keeps minor words (\"of\", \"the\", \"le\", \"des\"…) lowercase except at the start or the end of the title, following publishing conventions. Sentence case capitalizes only the first letter of each sentence. Capitalize Each Word also handles apostrophes and hyphens the way word processors do (\"l'été\" → \"L'Été\", \"rendez-vous\" → \"Rendez-Vous\")."
+    },
+    "examples": {
+      "title": "Practical examples",
+      "items": [
+        "Fixing a title typed with the caps lock on: \"WELCOME TO PARIS\" → \"Welcome to Paris\".",
+        "Preparing a book or film title in Title Case: \"gone with the wind\" → \"Gone With the Wind\".",
+        "Normalizing a list of names or cities to Capitalize Each Word.",
+        "Creating a stylized effect with Inverse Case for creative projects."
+      ]
+    },
+    "useCases": {
+      "title": "When to use it",
+      "items": [
+        "Correcting titles, headings and email subjects.",
+        "Cleaning up text extracted from PDFs or scans.",
+        "Formatting names, cities and keywords in Capitalized form.",
+        "Writers and editors applying consistent case rules to manuscripts."
+      ]
+    },
+    "limitations": {
+      "title": "Technical limits",
+      "items": [
+        "Case conversion is locale-dependent by nature: for example the Turkish dotted i. The tool follows the conventions of the text you provide as closely as standard Unicode rules allow.",
+        "Title Case rules vary slightly between style guides (AP, Chicago…); check yours for edge cases."
+      ]
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "q": "Does it handle French text and accents?",
+          "a": "Yes. É, À, Ç and other accented characters convert correctly in both directions, and French minor words are recognized in Title Case (\"le\", \"des\", \"à\"…)."
+        },
+        {
+          "q": "Can I apply several transformations in a row?",
+          "a": "Yes. Each transformation applies to the current result, so you can chain them. Undo restores the original text you pasted."
+        },
+        {
+          "q": "What is Inverse Case for?",
+          "a": "It swaps the case of every letter (\"Hello\" → \"hELLO\"). It is mostly used for creative, social-media or design effects."
+        }
+      ]
+    },
+    "ui": {
+      "inputPlaceholder": "Type or paste the text to convert…",
+      "transformations": "Transformations",
+      "modes": {
+        "uppercase": "UPPERCASE",
+        "lowercase": "lowercase",
+        "title": "Title Case",
+        "sentence": "Sentence case",
+        "capitalize": "Capitalize Each Word",
+        "inverse": "InVeRsE CaSe"
+      },
+      "result": "Result",
+      "undo": "Undo"
+    }
+  },
+  "removeDuplicateLines": {
+    "metaTitle": "Duplicate Line Remover — Delete Repeated Lines Online",
+    "metaDescription": "Remove duplicate lines from any list or text while keeping the original order. Options for case sensitivity, empty lines and whitespace. Free and instant.",
+    "intro": "Paste a list and remove every repeated line in one click. The first occurrence is kept, the original order is preserved, and you control case sensitivity, empty lines and surrounding whitespace.",
+    "guide": {
+      "title": "How to use the Duplicate Line Remover",
+      "steps": [
+        "Paste your list, dataset or text into the input area.",
+        "Choose the options: ignore case, remove empty lines, trim whitespace.",
+        "The cleaned list appears instantly with the number of duplicates removed.",
+        "Copy the result or download it as a .txt file."
+      ]
+    },
+    "howItWorks": {
+      "title": "Order and first occurrence preserved",
+      "body": "The tool walks through your lines once, remembering the lines it has already seen. The first time a line appears it is kept exactly where it is; every later copy is dropped. This guarantees the output list keeps the exact order of the original, which matters for rankings, playlists and ordered datasets."
+    },
+    "examples": {
+      "title": "Practical examples",
+      "items": [
+        "Deduplicating an email or keyword list before importing it.",
+        "Cleaning a log file where the same events repeat.",
+        "Removing duplicate entries from a shopping list or inventory.",
+        "Preparing a unique list of usernames, IDs or tags."
+      ]
+    },
+    "useCases": {
+      "title": "When to use it",
+      "items": [
+        "Marketers cleaning keyword or contact lists.",
+        "Developers deduplicating data files, exports and logs.",
+        "Administrators tidying inventories and reference lists.",
+        "Anyone who pastes a list somewhere and gets a \"duplicates not allowed\" error."
+      ]
+    },
+    "limitations": {
+      "title": "Technical limits",
+      "items": [
+        "The comparison is line-based: two lines must match exactly (or case-insensitively, if selected) to be considered duplicates.",
+        "\"Whitespace-only\" differences are handled by the trim option; partial similarities (typos) are not detected."
+      ]
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "q": "Does the tool keep the order of my lines?",
+          "a": "Yes. Lines stay in their original order, and for each set of duplicates the first occurrence is the one kept."
+        },
+        {
+          "q": "Can it ignore differences in case?",
+          "a": "Yes, enable the \"ignore case\" option and \"Paris\" / \"paris\" will be treated as duplicates."
+        },
+        {
+          "q": "Will it remove empty lines too?",
+          "a": "Only if you enable that option — by default empty lines are preserved unless they are exact duplicates of each other."
+        }
+      ]
+    },
+    "ui": {
+      "placeholder": "Paste your list here — one item per line…",
+      "options": {
+        "legend": "Options",
+        "ignoreCase": "Ignore case (A = a)",
+        "removeEmpty": "Remove empty lines",
+        "trimLines": "Trim surrounding spaces"
+      },
+      "removedCount": "{count, plural, one {# duplicate line removed} other {# duplicate lines removed}}",
+      "emptyRemoved": "{count, plural, one {# empty line removed} other {# empty lines removed}}",
+      "linesKept": "{kept} / {total} lines kept",
+      "result": "Cleaned list",
+      "emptyResult": "(the result is empty)"
+    }
+  },
+  "textCleaner": {
+    "metaTitle": "Text Cleaner — Remove Extra Spaces & Invisible Characters",
+    "metaDescription": "Clean text copied from Word or the web: remove extra spaces, invisible characters, normalize line endings and fix typographic quotes. Preview before applying.",
+    "intro": "Fix messy text in one pass: collapse doubled spaces, remove invisible characters, normalize line endings and clean up Word's typographic artifacts — with a full preview of every change before anything is applied.",
+    "guide": {
+      "title": "How to use the Text Cleaner",
+      "steps": [
+        "Paste your text (especially text copied from Word, a PDF or a website).",
+        "Enable the cleaning operations you want.",
+        "Review the preview: it lists exactly what will change.",
+        "Click Apply to produce the cleaned text.",
+        "Copy the result or download it as a .txt file."
+      ]
+    },
+    "howItWorks": {
+      "title": "Nothing is removed silently",
+      "body": "Every operation is opt-in and the preview summarizes the exact number of changes before you apply them. Invisible characters (zero-width spaces, BOM, soft hyphens) are the usual reason a text \"looks fine\" but behaves strangely; the cleaner removes them cleanly and tells you how many it found."
+    },
+    "examples": {
+      "title": "Practical examples",
+      "items": [
+        "Fixing text copied from Word where smart quotes and non-breaking spaces break code or searches.",
+        "Removing the zero-width characters that make two identical-looking words different.",
+        "Normalizing Windows line endings (CRLF) before pasting into a code editor or terminal.",
+        "Collapsing the double spaces left by a bad PDF extraction."
+      ]
+    },
+    "useCases": {
+      "title": "When to use it",
+      "items": [
+        "Writers pasting text between Word, the web and editors.",
+        "Developers cleaning strings before using them in code or datasets.",
+        "Students fixing text copied from PDFs for an assignment.",
+        "Data preparation before search, deduplication or import."
+      ]
+    },
+    "limitations": {
+      "title": "Technical limits",
+      "items": [
+        "The cleaner never changes spelling or punctuation beyond the operations you select.",
+        "Typographic quotes are only replaced when the Word-artifacts option is enabled — by default your typography is preserved."
+      ]
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "q": "Will it delete important content?",
+          "a": "No. Every operation is optional, and the preview shows the exact number of changes of each kind before you apply anything. Clean text is left untouched and reported as such."
+        },
+        {
+          "q": "What are invisible characters?",
+          "a": "Zero-width spaces, byte-order marks and soft hyphens are characters that take no visible space. They sneak into text copied from websites and cause search failures or comparison bugs."
+        },
+        {
+          "q": "Does it convert curly quotes to straight quotes?",
+          "a": "Only if you enable the Word-artifacts option. By default the cleaner preserves typographic quotes and only normalizes spacing and line endings."
+        }
+      ]
+    },
+    "ui": {
+      "placeholder": "Paste the text to clean…",
+      "options": {
+        "legend": "Cleaning operations",
+        "collapseSpaces": "Collapse multiple spaces",
+        "trimLines": "Trim each line",
+        "removeEmptyLines": "Remove empty lines",
+        "normalizeLineEndings": "Normalize line endings (CRLF → LF)",
+        "removeInvisibleChars": "Remove invisible characters",
+        "cleanWordArtifacts": "Clean Word artifacts (quotes, dashes, non-breaking spaces)"
+      },
+      "preview": {
+        "title": "Preview of changes",
+        "collapsedSpaces": "{count, plural, one {# space removed} other {# spaces removed}}",
+        "trimmedLines": "{count, plural, one {# line trimmed} other {# lines trimmed}}",
+        "removedEmptyLines": "{count, plural, one {# empty line removed} other {# empty lines removed}}",
+        "normalizedLineEndings": "{count, plural, one {# line ending normalized} other {# line endings normalized}}",
+        "removedInvisible": "{count, plural, one {# invisible character removed} other {# invisible characters removed}}",
+        "wordArtifacts": "Typographic quotes and special spaces normalized"
+      },
+      "apply": "Apply changes",
+      "alreadyClean": "Your text is already clean — nothing to change.",
+      "result": "Cleaned text",
+      "noSilentLoss": "Preview before applying: every operation is reported and nothing is removed without your approval."
+    }
+  },
+  "textDiffChecker": {
+    "metaTitle": "Text Diff Checker — Compare Two Texts Online",
+    "metaDescription": "Compare two texts word by word or line by line with highlighted additions and deletions, difference statistics and copyable results. 100% local, free.",
+    "intro": "Paste two versions of a text and see exactly what changed: additions and deletions are highlighted, statistics summarize the differences, and you can compare word by word or line by line.",
+    "guide": {
+      "title": "How to use the Text Diff Checker",
+      "steps": [
+        "Paste the original text in the left box.",
+        "Paste the modified text in the right box.",
+        "Choose word-by-word or line-by-line comparison.",
+        "Read the highlighted result: green for additions, red with strikethrough for deletions.",
+        "Copy a plain-text report of the differences if you need to share it."
+      ]
+    },
+    "howItWorks": {
+      "title": "A real diff algorithm, locally",
+      "body": "The comparison uses a classic minimal-difference algorithm (Myers diff, the same family used by Git). Word mode highlights the exact words that changed inside a sentence; line mode is best for structured content such as code, lists or configuration files. Both run entirely in your browser."
+    },
+    "examples": {
+      "title": "Practical examples",
+      "items": [
+        "Checking what an editor really changed in your article.",
+        "Comparing two versions of a contract paragraph.",
+        "Spotting the difference between two homework drafts.",
+        "Verifying that a translated paragraph keeps every figure and name."
+      ]
+    },
+    "useCases": {
+      "title": "When to use it",
+      "items": [
+        "Writers and editors reviewing revisions.",
+        "Students comparing sources or checking plagiarism-sensitive rewrites.",
+        "Lawyers and administrators verifying amendments.",
+        "Anyone who received \"the same text, updated\" and wants to know exactly what moved."
+      ]
+    },
+    "limitations": {
+      "title": "Technical limits",
+      "items": [
+        "Each text area accepts up to 500,000 characters — beyond that the browser slows down.",
+        "The diff shows changes in content, not meaning: a rewritten sentence appears as fully changed even if the idea is the same."
+      ]
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "q": "Is my text uploaded anywhere?",
+          "a": "No. The comparison runs entirely in your browser; neither version of your text is transmitted to any server."
+        },
+        {
+          "q": "What is the difference between word mode and line mode?",
+          "a": "Word mode pinpoints the exact words that changed, which is ideal for sentences. Line mode treats each line as a unit, which is clearer for lists, code or structured documents."
+        },
+        {
+          "q": "Can I copy the result?",
+          "a": "Yes — the copy button produces a plain-text report listing each addition and deletion, followed by the difference statistics."
+        }
+      ]
+    },
+    "ui": {
+      "original": "Original text",
+      "modified": "Modified text",
+      "originalPlaceholder": "Paste the first version here…",
+      "modifiedPlaceholder": "Paste the second version here…",
+      "mode": "Comparison mode",
+      "wordMode": "Word by word",
+      "lineMode": "Line by line",
+      "additions": "{count, plural, one {# addition} other {# additions}}",
+      "deletions": "{count, plural, one {# deletion} other {# deletions}}",
+      "result": "Differences",
+      "emptyResult": "Paste texts on both sides to compare them.",
+      "identical": "The two texts are identical.",
+      "copyResult": "Copy differences"
+    }
+  },
+  "lineCounter": {
+    "metaTitle": "Line Counter — Count Lines Online (Empty & Non-Empty)",
+    "metaDescription": "Count total lines, non-empty lines and empty lines in any text — live, with copy and download. Free, no upload, works with code, lists and lyrics.",
+    "intro": "Get an instant line count for any text — total lines, non-empty lines and blank lines — updating as you type, with one-click copy and download.",
+    "guide": {
+      "title": "How to use the Line Counter",
+      "steps": [
+        "Paste your text, code or list into the box.",
+        "The counts update instantly: total, non-empty and empty lines.",
+        "Copy the statistics or download the exact text as a .txt file."
+      ]
+    },
+    "howItWorks": {
+      "title": "Simple rules, honest numbers",
+      "body": "Lines are counted the way editors display them: a trailing newline does not create an extra empty line. Lines containing only spaces count as empty in the \"empty lines\" metric, which is the convention used by most code editors and file tools."
+    },
+    "examples": {
+      "title": "Practical examples",
+      "items": [
+        "Verifying that a code file fits a review guideline (\"under 300 lines\").",
+        "Counting the lines of a song, poem or script.",
+        "Checking the real size of a CSV or data file before importing it.",
+        "Measuring how much of a document is actual content versus blank lines."
+      ]
+    },
+    "useCases": {
+      "title": "When to use it",
+      "items": [
+        "Developers respecting line-count budgets.",
+        "Writers working with line-based formats (subtitles, lyrics, scripts).",
+        "Data analysts checking the size of exports.",
+        "Anyone curious about the structure of a text."
+      ]
+    },
+    "limitations": {
+      "title": "Technical limits",
+      "items": [
+        "The counter works on the text you paste, not on files: line endings are handled from the raw content.",
+        "A file with CRLF line endings is normalized by the display; the count stays accurate."
+      ]
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "q": "Does a final line break add an empty line?",
+          "a": "No. If your text ends with a newline, that newline does not create an additional empty line — matching the convention of text editors."
+        },
+        {
+          "q": "What counts as an \"empty\" line?",
+          "a": "A line that is completely empty or contains only spaces and tabs. The non-empty count therefore includes every line with visible content."
+        },
+        {
+          "q": "Can I count lines of a file without opening it?",
+          "a": "Open the file in any editor, select all, and paste it here — the count reflects the pasted content exactly, without any upload."
+        }
+      ]
+    },
+    "ui": {
+      "placeholder": "Paste your text, code or list — one line per row…",
+      "total": "Total lines",
+      "nonEmpty": "Non-empty lines",
+      "empty": "Empty lines",
+      "withText": "Lines with text"
+    }
+  }
+}

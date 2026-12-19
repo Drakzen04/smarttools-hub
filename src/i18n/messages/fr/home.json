@@ -1,0 +1,68 @@
+{
+  "home": {
+    "hero": {
+      "badge": "Gratuit · Sans inscription · Respect de la vie privée",
+      "title": "Des outils en ligne malins pour le texte, les PDF et les images",
+      "subtitle": "Comptez les mots, transformez du texte, fusionnez des PDF, compressez des images et bien plus — 20 outils gratuits et rapides qui fonctionnent entièrement dans votre navigateur. Sans compte, sans téléversement, sans limite sur vos données.",
+      "searchPlaceholder": "Rechercher un outil : compteur de mots, fusion PDF, QR code…",
+      "searchButton": "Rechercher"
+    },
+    "popular": {
+      "title": "Les outils les plus populaires",
+      "subtitle": "Les plus utilisés par nos visiteurs"
+    },
+    "categories": {
+      "title": "Parcourir par catégorie",
+      "subtitle": "Cinq familles d'outils pour les tâches quotidiennes",
+      "explore": "Explorer {category}"
+    },
+    "benefits": {
+      "title": "Pourquoi SmartTools Hub ?",
+      "subtitle": "Une plateforme construite autour de trois engagements",
+      "items": {
+        "free": {
+          "title": "Gratuit et sans limite",
+          "description": "Chaque outil fonctionne sans compte et sans paiement. Pas de filigrane, pas de quota quotidien sur les fonctions principales."
+        },
+        "private": {
+          "title": "Vos fichiers restent locaux",
+          "description": "Textes, PDF et images sont traités dans votre navigateur. Rien n'est téléversé, stocké ou partagé — jamais."
+        },
+        "fast": {
+          "title": "Résultats instantanés",
+          "description": "Comme tout fonctionne en local, les résultats apparaissent dès que vous tapez, sans temps d'attente de téléversement."
+        },
+        "multilingual": {
+          "title": "Anglais et français",
+          "description": "Toute la plateforme, y compris chaque interface d'outil, est disponible dans les deux langues."
+        },
+        "accessible": {
+          "title": "Accessible partout",
+          "description": "Conçu pour fonctionner sur ordinateur, tablette et téléphone, avec navigation au clavier et compatibilité lecteur d'écran."
+        },
+        "honest": {
+          "title": "Sans manipulations",
+          "description": "Pas de faux boutons, pas de redirections forcées, pas de publicités trompeuses. Les outils d'abord, le reste ensuite."
+        }
+      }
+    },
+    "recentlyAdded": {
+      "title": "Outils récemment ajoutés",
+      "subtitle": "De nouveaux utilitaires rejoignent la collection"
+    },
+    "privacy": {
+      "title": "La confidentialité n'est pas une option — c'est la fondation",
+      "description": "La plupart des outils en ligne envoient vos documents vers un serveur. Nous avons choisi l'approche inverse : SmartTools Hub réalise chaque conversion, compression et calcul dans votre propre navigateur. Vos dissertations, contrats, factures et photos ne quittent jamais votre appareil — et c'est une garantie technique, pas une promesse.",
+      "cta": "Lire notre politique de confidentialité",
+      "bullet1": "Aucun téléversement — traitement 100 % local",
+      "bullet2": "Aucun compte requis",
+      "bullet3": "Aucun suivi du contenu que vous traitez",
+      "bullets": ""
+    },
+    "cta": {
+      "title": "Prêt à vous mettre au travail ?",
+      "description": "Parcourez le catalogue complet et trouvez l'outil exact dont vous avez besoin.",
+      "button": "Explorer les 20 outils"
+    }
+  }
+}

@@ -1,0 +1,540 @@
+{
+  "wordCounter": {
+    "metaTitle": "Compteur de mots — Comptez mots, caractères et phrases",
+    "metaDescription": "Compteur de mots gratuit en ligne : mots, caractères, phrases, paragraphes, lignes, temps de lecture et de parole en temps réel. Aucun envoi de données.",
+    "intro": "Collez ou saisissez n'importe quel texte et obtenez instantanément le nombre de mots, de caractères, de phrases et de paragraphes, ainsi qu'une estimation des durées de lecture et d'oral.",
+    "guide": {
+      "title": "Comment utiliser le compteur de mots",
+      "steps": [
+        "Collez votre texte dans la zone ci-dessus, ou commencez à écrire directement.",
+        "Les statistiques se mettent à jour instantanément — aucun bouton à presser.",
+        "Consultez les détails utiles : mots, caractères (avec et sans espaces), phrases, paragraphes et lignes.",
+        "Servez-vous des temps de lecture et de parole estimés pour calibrer un discours ou un article.",
+        "Copiez l'ensemble des statistiques ou réinitialisez le texte en un clic."
+      ]
+    },
+    "howItWorks": {
+      "title": "Fonctionnement du comptage",
+      "body": "Les mots sont détectés grâce aux règles Unicode qui reconnaissent l'anglais, le français et d'autres langues, y compris les accents, les apostrophes et les mots composés. Les caractères sont comptés en caractères réels et non en octets : un émoji vaut un seul caractère. Le temps de lecture suppose 200 mots par minute et le temps de parole 130 mots par minute, les moyennes les plus utilisées. Tout est calculé dans votre navigateur, au moment où vous tapez."
+    },
+    "examples": {
+      "title": "Exemples concrets",
+      "items": [
+        "Vérifier qu'un message tient sous 280 caractères ou une méta description sous 160.",
+        "S'assurer qu'une dissertation atteint le minimum de mots exigé par un professeur.",
+        "Préparer un discours de 5 minutes en restant proche d'environ 650 mots.",
+        "Respecter une consigne de rendu du type « 250 mots maximum »."
+      ]
+    },
+    "useCases": {
+      "title": "Dans quels cas l'utiliser",
+      "items": [
+        "Étudiants rédigeant dissertations, résumés ou candidatures avec limites de mots.",
+        "Rédacteurs et journalistes suivant la longueur d'un article.",
+        "Conférenciers préparant une intervention ou un script de podcast.",
+        "Traducteurs mesurant le volume d'un texte source.",
+        "Toute personne voulant des chiffres fiables sans téléverser son texte."
+      ]
+    },
+    "limitations": {
+      "title": "Limites techniques",
+      "items": [
+        "Les institutions comptent parfois les mots différemment (mots composés, chiffres) ; vérifiez les règles applicables à votre travail.",
+        "Les temps de lecture et de parole sont des estimations basées sur des vitesses moyennes, pas des prédictions.",
+        "Les textes très volumineux sont traités localement, avec une limite de 2 millions de caractères."
+      ]
+    },
+    "faq": {
+      "title": "Questions fréquentes",
+      "items": [
+        {
+          "q": "Mon texte est-il envoyé à un serveur ?",
+          "a": "Non. Le comptage se déroule entièrement dans votre navigateur, sur votre appareil. Votre texte n'est jamais transmis, stocké ni lu par quiconque."
+        },
+        {
+          "q": "Comment les mots sont-ils comptés ?",
+          "a": "Un mot est une suite de lettres ou de chiffres, y compris les accents et les apostrophes ou traits d'union internes : « l'été » et « rendez-vous » comptent chacun pour un mot, comme dans les traitements de texte usuels."
+        },
+        {
+          "q": "Un émoji compte-t-il pour un ou deux caractères ?",
+          "a": "Pour un. Le compteur mesure les caractères réels (points de code Unicode) : un émoji tel que 👍 vaut un seul caractère, même s'il occupe deux octets en interne."
+        },
+        {
+          "q": "Quelle vitesse de lecture est utilisée pour le temps estimé ?",
+          "a": "200 mots par minute en lecture silencieuse et 130 mots par minute à l'oral, qui sont les moyennes les plus répandues. Votre rythme propre peut différer."
+        }
+      ]
+    },
+    "ui": {
+      "placeholder": "Saisissez ou collez votre texte ici — les statistiques se mettent à jour pendant que vous écrivez…",
+      "stats": {
+        "words": "Mots",
+        "characters": "Caractères",
+        "charactersNoSpaces": "Sans espaces",
+        "sentences": "Phrases",
+        "paragraphs": "Paragraphes",
+        "lines": "Lignes",
+        "readingTime": "Temps de lecture estimé",
+        "speakingTime": "Temps de parole estimé"
+      }
+    }
+  },
+  "characterCounter": {
+    "metaTitle": "Compteur de caractères — En ligne et gratuit",
+    "metaDescription": "Comptez les caractères avec ou sans espaces, les lettres, les chiffres et la ponctuation — avec limites personnalisées et barre de progression. 100 % local.",
+    "intro": "Obtenez un comptage précis des caractères de n'importe quel texte — avec ou sans espaces — ainsi que des lettres, chiffres et signes de ponctuation, et suivez votre progression par rapport à la limite de votre choix.",
+    "guide": {
+      "title": "Comment utiliser le compteur de caractères",
+      "steps": [
+        "Collez votre texte dans la zone de saisie.",
+        "Lisez les comptages en direct : total, sans espaces, lettres, chiffres et ponctuation.",
+        "Choisissez une limite prédéfinie (140, 160, 280…) ou saisissez la vôtre.",
+        "Surveillez la barre de progression qui vire au rouge quand la limite est dépassée.",
+        "Copiez le rapport complet quand vous avez terminé."
+      ]
+    },
+    "howItWorks": {
+      "title": "Unicode correctement géré",
+      "body": "Les caractères sont comptés en caractères réels (points de code), pas en octets internes : une lettre accentuée comme é vaut un, un émoji aussi. Lettres, chiffres et ponctuation sont détectés via les catégories Unicode : le comportement est identique en anglais, en français, en espagnol et dans des centaines d'écritures."
+    },
+    "examples": {
+      "title": "Exemples concrets",
+      "items": [
+        "Garder un message sous les 280 caractères, un titre sous 70 ou une méta description sous 160.",
+        "Respecter les limites d'un SMS avant l'envoi d'une campagne.",
+        "Remplir des formulaires qui acceptent un nombre maximal de caractères.",
+        "Vérifier qu'un nom d'utilisateur, une bio ou une description respecte les règles d'une plateforme."
+      ]
+    },
+    "useCases": {
+      "title": "Dans quels cas l'utiliser",
+      "items": [
+        "Gestionnaires de réseaux sociaux écrivant sous contrainte stricte.",
+        "Spécialistes SEO optimisant titres et méta descriptions.",
+        "Développeurs validant des longueurs de saisie avant soumission.",
+        "Toute personne remplissant un champ limité sur un site officiel."
+      ]
+    },
+    "limitations": {
+      "title": "Limites techniques",
+      "items": [
+        "Certaines plateformes comptent en octets et non en caractères ; si la limite est stricte, gardez une petite marge.",
+        "Les textes jusqu'à 2 millions de caractères sont pris en charge localement."
+      ]
+    },
+    "faq": {
+      "title": "Questions fréquentes",
+      "items": [
+        {
+          "q": "Pourquoi un autre outil affiche-t-il un compte différent ?",
+          "a": "Le plus souvent parce qu'il compte des octets (un émoji = 2 ou plus) ou des unités UTF-16. Ce compteur mesure les caractères réels, ce que font la quasi-totalité des plateformes modernes."
+        },
+        {
+          "q": "Puis-je définir ma propre limite ?",
+          "a": "Oui. Choisissez une valeur prédéfinie ou saisissez une limite personnalisée ; la barre de progression et l'indicateur de dépassement suivent votre choix."
+        },
+        {
+          "q": "Les lettres accentuées sont-elles comptées correctement ?",
+          "a": "Oui. é, à, ü, ñ et toutes les autres lettres accentuées comptent pour exactement un caractère, et elles sont incluses dans le compte de lettres."
+        }
+      ]
+    },
+    "ui": {
+      "placeholder": "Saisissez ou collez votre texte pour compter ses caractères…",
+      "characters": "Caractères",
+      "noSpaces": "Sans espaces",
+      "letters": "Lettres",
+      "digits": "Chiffres",
+      "punctuation": "Ponctuation",
+      "limitLabel": "Limite à suivre",
+      "customLimit": "Perso.",
+      "progressLabel": "Progression vers la limite",
+      "overLimit": "{count, plural, one {# caractère au-dessus de la limite} other {# caractères au-dessus de la limite}}",
+      "report": {
+        "characters": "Caractères (avec espaces)",
+        "noSpaces": "Caractères (sans espaces)",
+        "letters": "Lettres",
+        "digits": "Chiffres",
+        "punctuation": "Ponctuation",
+        "limit": "Limite"
+      }
+    }
+  },
+  "caseConverter": {
+    "metaTitle": "Convertisseur de casse — MAJUSCULES, minuscules, Capitalisation",
+    "metaDescription": "Convertissez un texte en MAJUSCULES, minuscules, Casse du titre, Casse de la phrase, Majuscule à chaque mot ou cAsSe iNvErSe. Accents et apostrophes gérés. Gratuit.",
+    "intro": "Transformez n'importe quel texte selon six styles de casse — MAJUSCULES, minuscules, casse du titre, casse de la phrase, majuscule à chaque mot et casse inverse — avec une gestion correcte des accents et des apostrophes.",
+    "guide": {
+      "title": "Comment utiliser le convertisseur de casse",
+      "steps": [
+        "Collez votre texte dans la zone de saisie.",
+        "Cliquez sur l'un des six boutons de transformation.",
+        "Le résultat apparaît immédiatement ; vous pouvez enchaîner les transformations.",
+        "Copiez le résultat ou téléchargez-le en fichier .txt.",
+        "Utilisez Annuler pour revenir au texte d'origine, ou Réinitialiser pour tout effacer."
+      ]
+    },
+    "howItWorks": {
+      "title": "Des règles linguistiques, pas seulement des lettres",
+      "body": "La casse du titre garde en minuscules les petits mots (« de », « le », « the », « of »…) sauf en début et en fin de titre, selon les conventions éditoriales. La casse de la phrase ne met une majuscule qu'au début de chaque phrase. La majuscule à chaque mot gère aussi les apostrophes et les traits d'union comme le font les traitements de texte (« l'été » → « L'Été », « rendez-vous » → « Rendez-Vous »)."
+    },
+    "examples": {
+      "title": "Exemples concrets",
+      "items": [
+        "Corriger un titre tapé avec la touche majuscule bloquée : « BIENVENUE À PARIS » → « Bienvenue à Paris ».",
+        "Préparer un titre de livre ou de film en casse du titre : « autant en emporte le vent » → « Autant en Emporte le Vent ».",
+        "Normaliser une liste de noms ou de villes en majuscule à chaque mot.",
+        "Créer un effet stylisé avec la casse inverse pour des projets créatifs."
+      ]
+    },
+    "useCases": {
+      "title": "Dans quels cas l'utiliser",
+      "items": [
+        "Corriger des titres, intertitres et objets d'e-mail.",
+        "Nettoyer un texte extrait d'un PDF ou d'un scan.",
+        "Mettre en forme des noms, villes et mots-clés.",
+        "Rédacteurs et éditeurs appliquant des règles de casse cohérentes."
+      ]
+    },
+    "limitations": {
+      "title": "Limites techniques",
+      "items": [
+        "La conversion de casse dépend par nature de la langue : le i pointu turc en est l'exemple classique. L'outil suit au mieux les conventions du texte fourni selon les règles Unicode standard.",
+        "Les règles de casse du titre varient légèrement entre guides de style ; vérifiez le vôtre pour les cas limites."
+      ]
+    },
+    "faq": {
+      "title": "Questions fréquentes",
+      "items": [
+        {
+          "q": "Le convertisseur gère-t-il le français et les accents ?",
+          "a": "Oui. É, À, Ç et les autres lettres accentuées se convertissent correctement dans les deux sens, et les petits mots français sont reconnus en casse du titre (« le », « des », « à »…)."
+        },
+        {
+          "q": "Puis-je appliquer plusieurs transformations d'affilée ?",
+          "a": "Oui. Chaque transformation s'applique au résultat courant, donc elles se combinent. Annuler restaure le texte d'origine collé."
+        },
+        {
+          "q": "À quoi sert la casse inverse ?",
+          "a": "Elle inverse la casse de chaque lettre (« Bonjour » → « bONJOUR »). On l'utilise surtout pour des effets créatifs, réseaux sociaux ou design."
+        }
+      ]
+    },
+    "ui": {
+      "inputPlaceholder": "Saisissez ou collez le texte à convertir…",
+      "transformations": "Transformations",
+      "modes": {
+        "uppercase": "MAJUSCULES",
+        "lowercase": "minuscules",
+        "title": "Casse du titre",
+        "sentence": "Casse de la phrase",
+        "capitalize": "Majuscule à chaque mot",
+        "inverse": "CaSsE InVeRsE"
+      },
+      "result": "Résultat",
+      "undo": "Annuler"
+    }
+  },
+  "removeDuplicateLines": {
+    "metaTitle": "Supprimer les lignes en double — Outil en ligne gratuit",
+    "metaDescription": "Supprimez les lignes en double de n'importe quelle liste en conservant l'ordre d'origine. Options de casse, lignes vides et espaces. Gratuit et instantané.",
+    "intro": "Collez une liste et supprimez toutes les lignes répétées en un clic. La première occurrence est conservée, l'ordre d'origine est préservé, et vous maîtrisez la casse, les lignes vides et les espaces.",
+    "guide": {
+      "title": "Comment supprimer les doublons",
+      "steps": [
+        "Collez votre liste, vos données ou votre texte dans la zone de saisie.",
+        "Choisissez les options : ignorer la casse, supprimer les lignes vides, trimer les espaces.",
+        "La liste nettoyée apparaît instantanément avec le nombre de doublons supprimés.",
+        "Copiez le résultat ou téléchargez-le en fichier .txt."
+      ]
+    },
+    "howItWorks": {
+      "title": "Ordre et première occurrence préservés",
+      "body": "L'outil parcourt vos lignes une seule fois en mémorisant celles déjà rencontrées. À la première apparition, la ligne est conservée à sa place ; chaque copie ultérieure est éliminée. La sortie conserve donc exactement l'ordre de l'origine, ce qui compte pour les classements, listes ordonnées et jeux de données."
+    },
+    "examples": {
+      "title": "Exemples concrets",
+      "items": [
+        "Dédupliquer une liste d'e-mails ou de mots-clés avant un import.",
+        "Nettoyer un fichier de journal où les mêmes événements se répètent.",
+        "Supprimer les entrées redondantes d'une liste de courses ou d'un inventaire.",
+        "Préparer une liste unique de noms d'utilisateurs, identifiants ou étiquettes."
+      ]
+    },
+    "useCases": {
+      "title": "Dans quels cas l'utiliser",
+      "items": [
+        "Marketeurs nettoyant des listes de contacts ou de mots-clés.",
+        "Développeurs dédupliquant des fichiers, exports et journaux.",
+        "Administrateurs organisant des inventaires et listes de référence.",
+        "Toute personne qui colle une liste quelque part et reçoit une erreur « doublons non autorisés »."
+      ]
+    },
+    "limitations": {
+      "title": "Limites techniques",
+      "items": [
+        "La comparaison se fait ligne par ligne : deux lignes doivent être identiques (ou insensibles à la casse si l'option est active) pour être des doublons.",
+        "Les différences d'espaces sont gérées par l'option de trim ; les similarités partielles (fautes de frappe) ne sont pas détectées."
+      ]
+    },
+    "faq": {
+      "title": "Questions fréquentes",
+      "items": [
+        {
+          "q": "L'ordre de mes lignes est-il conservé ?",
+          "a": "Oui. Les lignes restent dans leur ordre d'origine et, pour chaque groupe de doublons, c'est la première occurrence qui est conservée."
+        },
+        {
+          "q": "Peut-on ignorer les différences de casse ?",
+          "a": "Oui, activez l'option « ignorer la casse » et « Paris » / « paris » seront traités comme des doublons."
+        },
+        {
+          "q": "Les lignes vides sont-elles aussi supprimées ?",
+          "a": "Uniquement si vous activez cette option — par défaut les lignes vides sont conservées, sauf si elles se répètent exactement."
+        }
+      ]
+    },
+    "ui": {
+      "placeholder": "Collez votre liste ici — un élément par ligne…",
+      "options": {
+        "legend": "Options",
+        "ignoreCase": "Ignorer la casse (A = a)",
+        "removeEmpty": "Supprimer les lignes vides",
+        "trimLines": "Supprimer les espaces autour"
+      },
+      "removedCount": "{count, plural, one {# ligne en double supprimée} other {# lignes en double supprimées}}",
+      "emptyRemoved": "{count, plural, one {# ligne vide supprimée} other {# lignes vides supprimées}}",
+      "linesKept": "{kept} / {total} lignes conservées",
+      "result": "Liste nettoyée",
+      "emptyResult": "(le résultat est vide)"
+    }
+  },
+  "textCleaner": {
+    "metaTitle": "Nettoyeur de texte — Espaces doubles et caractères invisibles",
+    "metaDescription": "Nettoyez un texte copié depuis Word ou le web : supprimez les espaces en trop, les caractères invisibles, normalisez les retours à la ligne. Aperçu avant application.",
+    "intro": "Corrigez un texte brouillon en une passe : réduisez les espaces doubles, supprimez les caractères invisibles, normalisez les retours à la ligne et nettoyez les artefacts typographiques de Word — avec un aperçu complet de chaque modification avant d'appliquer.",
+    "guide": {
+      "title": "Comment utiliser le nettoyeur de texte",
+      "steps": [
+        "Collez votre texte (notamment depuis Word, un PDF ou un site web).",
+        "Activez les opérations de nettoyage souhaitées.",
+        "Consultez l'aperçu : il liste exactement ce qui va changer.",
+        "Cliquez sur Appliquer pour produire le texte nettoyé.",
+        "Copiez le résultat ou téléchargez-le en fichier .txt."
+      ]
+    },
+    "howItWorks": {
+      "title": "Rien n'est supprimé en silence",
+      "body": "Chaque opération est optionnelle et l'aperçu résume le nombre exact de modifications avant application. Les caractères invisibles (espaces de largeur nulle, BOM, traits d'union conditionnels) sont la raison habituelle pour laquelle un texte « paraît normal » mais se comporte bizarrement ; le nettoyeur les élimine proprement et vous dit combien il en a trouvé."
+    },
+    "examples": {
+      "title": "Exemples concrets",
+      "items": [
+        "Corriger un texte copié de Word dont les guillemets typographiques et espaces insécables cassent le code ou les recherches.",
+        "Supprimer les caractères de largeur nulle qui rendent deux mots identiques différents.",
+        "Normaliser les retours à la ligne Windows (CRLF) avant de coller dans un éditeur de code ou un terminal.",
+        "Réduire les espaces doubles laissés par une mauvaise extraction PDF."
+      ]
+    },
+    "useCases": {
+      "title": "Dans quels cas l'utiliser",
+      "items": [
+        "Rédacteurs collant du texte entre Word, le web et les éditeurs.",
+        "Développeurs nettoyant des chaînes avant usage dans du code ou des données.",
+        "Étudiants corrigeant un texte copié d'un PDF pour un devoir.",
+        "Préparation de données avant recherche, déduplication ou import."
+      ]
+    },
+    "limitations": {
+      "title": "Limites techniques",
+      "items": [
+        "Le nettoyeur ne modifie jamais l'orthographe ni la ponctuation au-delà des opérations sélectionnées.",
+        "Les guillemets typographiques ne sont remplacés que si l'option « artefacts Word » est activée — par défaut votre typographie est préservée."
+      ]
+    },
+    "faq": {
+      "title": "Questions fréquentes",
+      "items": [
+        {
+          "q": "Va-t-il supprimer du contenu important ?",
+          "a": "Non. Chaque opération est optionnelle et l'aperçu affiche le nombre exact de modifications de chaque type avant application. Un texte propre reste inchangé et est signalé comme tel."
+        },
+        {
+          "q": "Que sont les caractères invisibles ?",
+          "a": "Les espaces de largeur nulle, les marques d'ordre des octets et les traits d'union conditionnels sont des caractères qui n'occupent aucun espace visible. Ils s'infiltrent dans les textes copiés depuis des sites web et provoquent des échecs de recherche ou des bugs de comparaison."
+        },
+        {
+          "q": "Le nettoyeur convertit-il les guillemets courbes en guillemets droits ?",
+          "a": "Seulement si vous activez l'option « artefacts Word ». Par défaut le nettoyeur préserve la typographie et se contente de normaliser les espaces et retours à la ligne."
+        }
+      ]
+    },
+    "ui": {
+      "placeholder": "Collez le texte à nettoyer…",
+      "options": {
+        "legend": "Opérations de nettoyage",
+        "collapseSpaces": "Réduire les espaces multiples",
+        "trimLines": "Trimer chaque ligne",
+        "removeEmptyLines": "Supprimer les lignes vides",
+        "normalizeLineEndings": "Normaliser les retours à la ligne (CRLF → LF)",
+        "removeInvisibleChars": "Supprimer les caractères invisibles",
+        "cleanWordArtifacts": "Nettoyer les artefacts Word (guillemets, tirets, espaces insécables)"
+      },
+      "preview": {
+        "title": "Aperçu des modifications",
+        "collapsedSpaces": "{count, plural, one {# espace supprimé} other {# espaces supprimés}}",
+        "trimmedLines": "{count, plural, one {# ligne trimée} other {# lignes trimées}}",
+        "removedEmptyLines": "{count, plural, one {# ligne vide supprimée} other {# lignes vides supprimées}}",
+        "normalizedLineEndings": "{count, plural, one {# retour à la ligne normalisé} other {# retours à la ligne normalisés}}",
+        "removedInvisible": "{count, plural, one {# caractère invisible supprimé} other {# caractères invisibles supprimés}}",
+        "wordArtifacts": "Guillemets typographiques et espaces spéciaux normalisés"
+      },
+      "apply": "Appliquer les modifications",
+      "alreadyClean": "Votre texte est déjà propre — rien à changer.",
+      "result": "Texte nettoyé",
+      "noSilentLoss": "Aperçu avant application : chaque opération est signalée, rien n'est supprimé sans votre accord."
+    }
+  },
+  "textDiffChecker": {
+    "metaTitle": "Comparateur de texte — Comparez deux textes en ligne",
+    "metaDescription": "Comparez deux textes mot par mot ou ligne par ligne avec ajouts et suppressions surlignés, statistiques de différences et résultat copiable. 100 % local.",
+    "intro": "Collez deux versions d'un texte et voyez exactement ce qui a changé : ajouts et suppressions sont surlignés, les statistiques résument les différences, et vous pouvez comparer mot par mot ou ligne par ligne.",
+    "guide": {
+      "title": "Comment comparer deux textes",
+      "steps": [
+        "Collez le texte d'origine dans la zone de gauche.",
+        "Collez le texte modifié dans la zone de droite.",
+        "Choisissez la comparaison mot par mot ou ligne par ligne.",
+        "Lisez le résultat surligné : vert pour les ajouts, rouge barré pour les suppressions.",
+        "Copiez un rapport en texte clair des différences si besoin de le partager."
+      ]
+    },
+    "howItWorks": {
+      "title": "Un vrai algorithme de diff, localement",
+      "body": "La comparaison utilise un algorithme classique de différence minimale (diff de Myers, la même famille que Git). Le mode mot surligne les mots exactement modifiés dans une phrase ; le mode ligne convient mieux aux contenus structurés comme le code, les listes ou les fichiers de configuration. Tout s'exécute dans votre navigateur."
+    },
+    "examples": {
+      "title": "Exemples concrets",
+      "items": [
+        "Vérifier ce qu'un éditeur a réellement modifié dans votre article.",
+        "Comparer deux versions d'un paragraphe de contrat.",
+        "Repérer la différence entre deux brouillons d'un devoir.",
+        "S'assurer qu'un paragraphe traduit conserve chaque chiffre et nom propre."
+      ]
+    },
+    "useCases": {
+      "title": "Dans quels cas l'utiliser",
+      "items": [
+        "Rédacteurs et éditeurs relisant des révisions.",
+        "Étudiants comparant des sources ou vérifiant des réécritures sensibles au plagiat.",
+        "Juristes et administrateurs vérifiant des avenants.",
+        "Toute personne ayant reçu « le même texte, mis à jour » et voulant savoir ce qui a bougé."
+      ]
+    },
+    "limitations": {
+      "title": "Limites techniques",
+      "items": [
+        "Chaque zone de texte accepte jusqu'à 500 000 caractères — au-delà, le navigateur ralentit.",
+        "Le diff montre les changements de contenu, pas de sens : une phrase réécrite apparaît comme entièrement modifiée même si l'idée est la même."
+      ]
+    },
+    "faq": {
+      "title": "Questions fréquentes",
+      "items": [
+        {
+          "q": "Mon texte est-il téléversé quelque part ?",
+          "a": "Non. La comparaison s'exécute entièrement dans votre navigateur ; aucune des deux versions n'est transmise à un serveur."
+        },
+        {
+          "q": "Quelle différence entre le mode mot et le mode ligne ?",
+          "a": "Le mode mot localise les mots exactement modifiés, idéal pour des phrases. Le mode ligne traite chaque ligne comme une unité, plus lisible pour des listes, du code ou des documents structurés."
+        },
+        {
+          "q": "Puis-je copier le résultat ?",
+          "a": "Oui — le bouton copier produit un rapport en texte clair listant chaque ajout et suppression, suivi des statistiques de différences."
+        }
+      ]
+    },
+    "ui": {
+      "original": "Texte d'origine",
+      "modified": "Texte modifié",
+      "originalPlaceholder": "Collez la première version ici…",
+      "modifiedPlaceholder": "Collez la deuxième version ici…",
+      "mode": "Mode de comparaison",
+      "wordMode": "Mot par mot",
+      "lineMode": "Ligne par ligne",
+      "additions": "{count, plural, one {# ajout} other {# ajouts}}",
+      "deletions": "{count, plural, one {# suppression} other {# suppressions}}",
+      "result": "Différences",
+      "emptyResult": "Collez des textes des deux côtés pour les comparer.",
+      "identical": "Les deux textes sont identiques.",
+      "copyResult": "Copier les différences"
+    }
+  },
+  "lineCounter": {
+    "metaTitle": "Compteur de lignes — Comptez en ligne (vides et non vides)",
+    "metaDescription": "Comptez les lignes totales, non vides et vides de n'importe quel texte — en direct, avec copie et téléchargement. Gratuit, sans téléversement.",
+    "intro": "Obtenez un comptage de lignes instantané pour n'importe quel texte — lignes totales, non vides et vides — mis à jour pendant que vous tapez, avec copie et téléchargement en un clic.",
+    "guide": {
+      "title": "Comment utiliser le compteur de lignes",
+      "steps": [
+        "Collez votre texte, code ou liste dans la zone.",
+        "Les comptages se mettent à jour instantanément : total, non vides et vides.",
+        "Copiez les statistiques ou téléchargez le texte exact en fichier .txt."
+      ]
+    },
+    "howItWorks": {
+      "title": "Des règles simples, des chiffres honnêtes",
+      "body": "Les lignes sont comptées comme les éditeurs les affichent : un retour à la ligne final ne crée pas de ligne vide supplémentaire. Les lignes ne contenant que des espaces comptent comme vides, conformément à la convention de la plupart des éditeurs de code et outils de fichiers."
+    },
+    "examples": {
+      "title": "Exemples concrets",
+      "items": [
+        "Vérifier qu'un fichier de code respecte une consigne de revue (« moins de 300 lignes »).",
+        "Compter les lignes d'une chanson, d'un poème ou d'un script.",
+        "Contrôler la taille réelle d'un CSV ou d'un fichier de données avant import.",
+        "Mesurer la part de contenu réel d'un document face aux lignes vides."
+      ]
+    },
+    "useCases": {
+      "title": "Dans quels cas l'utiliser",
+      "items": [
+        "Développeurs respectant des budgets de lignes.",
+        "Auteurs travaillant sur des formats en lignes (sous-titres, paroles, scripts).",
+        "Analystes vérifiant la taille d'exports.",
+        "Toute personne curieuse de la structure d'un texte."
+      ]
+    },
+    "limitations": {
+      "title": "Limites techniques",
+      "items": [
+        "Le compteur travaille sur le texte collé, pas sur des fichiers : les retours à la ligne sont gérés depuis le contenu brut.",
+        "Un fichier en CRLF est normalisé à l'affichage ; le comptage reste exact."
+      ]
+    },
+    "faq": {
+      "title": "Questions fréquentes",
+      "items": [
+        {
+          "q": "Un retour à la ligne final ajoute-t-il une ligne vide ?",
+          "a": "Non. Si votre texte se termine par un retour à la ligne, celui-ci ne crée pas de ligne vide supplémentaire — conformément à la convention des éditeurs de texte."
+        },
+        {
+          "q": "Qu'est-ce qu'une ligne « vide » ?",
+          "a": "Une ligne entièrement vide ou ne contenant que des espaces et tabulations. Le compteur non vide inclut donc chaque ligne avec du contenu visible."
+        },
+        {
+          "q": "Puis-je compter les lignes d'un fichier sans l'ouvrir ?",
+          "a": "Ouvrez le fichier dans n'importe quel éditeur, sélectionnez tout et collez-le ici — le comptage reflète exactement le contenu collé, sans aucun téléversement."
+        }
+      ]
+    },
+    "ui": {
+      "placeholder": "Collez votre texte, code ou liste — une ligne par ligne…",
+      "total": "Lignes totales",
+      "nonEmpty": "Lignes non vides",
+      "empty": "Lignes vides",
+      "withText": "Lignes avec texte"
+    }
+  }
+}

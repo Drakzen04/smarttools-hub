@@ -1,0 +1,290 @@
+{
+  "imageCompressor": {
+    "metaTitle": "Image Compressor — Reduce JPG, PNG & WebP Size Online",
+    "metaDescription": "Compress JPG, PNG and WebP images in your browser with a live before/after comparison. Honest results: if no reduction is possible, we tell you.",
+    "intro": "Make your images lighter without leaving your device. Choose a compression level, compare the before and after, and download the lighter version — or keep the original if it is already optimal.",
+    "guide": {
+      "title": "How to compress an image",
+      "steps": [
+        "Import a JPG, PNG or WebP file (up to 25 MB).",
+        "Set the compression level with the slider — the result updates instantly.",
+        "Compare the two images and the two file sizes side by side.",
+        "Download the compressed image, or the original if no reduction was achieved."
+      ]
+    },
+    "howItWorks": {
+      "title": "Re-encoding on your device",
+      "body": "The image is decoded and re-encoded at the chosen quality level by your own browser, inside a background worker so the page never freezes. PNG files keep their transparency; JPG and WebP are re-encoded with the quality you choose. The reported reduction is always the real difference between the actual file sizes."
+    },
+    "examples": {
+      "title": "Practical examples",
+      "items": [
+        "Getting a photo under an email or messaging attachment limit.",
+        "Reducing the weight of images before uploading them to a website or CMS.",
+        "Preparing photos for a form that caps file size.",
+        "Batch-lightening screenshots for documentation or tutorials."
+      ]
+    },
+    "useCases": {
+      "title": "When to use it",
+      "items": [
+        "Website and blog owners optimizing page weight.",
+        "Students compressing images for submissions.",
+        "Freelancers sending visuals to clients.",
+        "Anyone sharing photos on limited connections."
+      ]
+    },
+    "limitations": {
+      "title": "Technical limits",
+      "items": [
+        "An image that is already optimized may not shrink further — you will be told honestly and the original preserved.",
+        "JPEG and WebP compression is lossy: too low a quality produces visible artifacts. 60-80% is usually the sweet spot.",
+        "PNG files keep their transparency but generally compress less than photos in JPG/WebP."
+      ]
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "q": "Will the image lose quality?",
+          "a": "JPG and WebP use lossy compression: below roughly 80% the loss becomes perceptible on close inspection. Test different levels and judge with your own eyes using the live comparison."
+        },
+        {
+          "q": "Does the tool keep PNG transparency?",
+          "a": "Yes. PNG images are re-encoded as PNG, so transparent areas stay transparent."
+        },
+        {
+          "q": "Why did my image not get smaller?",
+          "a": "If the source is already well optimized, re-encoding cannot conjure a gain. The tool reports it honestly instead of pretending, and offers your original file."
+        }
+      ]
+    },
+    "ui": {
+      "qualityLabel": "Compression level",
+      "qualityHint": "Higher = better quality and larger file. Lower = smaller file.",
+      "compressButton": "Compress image",
+      "before": "Before",
+      "after": "After",
+      "beforeAlt": "Original image",
+      "afterAlt": "Compressed image",
+      "notSmaller": "No reduction possible: this image is already well optimized. The original file is preserved for download.",
+      "downloadCompressed": "Download the compressed image",
+      "downloadOriginal": "Download the original image"
+    }
+  },
+  "imageConverter": {
+    "metaTitle": "Image Converter — JPG, PNG & WebP Conversion Online",
+    "metaDescription": "Convert images between JPG, PNG and WebP in your browser, with quality control and transparency warnings. Free, instant, no upload.",
+    "intro": "Convert your images between the three formats the modern web uses, with control over quality and a clear warning when a conversion would flatten transparency.",
+    "guide": {
+      "title": "How to convert an image",
+      "steps": [
+        "Import a JPG, PNG or WebP file.",
+        "Choose the output format: JPG, PNG or WebP.",
+        "Adjust the quality if the target format is JPG or WebP.",
+        "Convert, preview the result, and download it."
+      ]
+    },
+    "howItWorks": {
+      "title": "Format by format",
+      "body": "PNG is lossless and handles transparency — perfect for logos and screenshots. JPG is lighter and ideal for photos, but cannot store transparency. WebP offers the best of both: smaller files with quality close to JPG and transparency support. The tool decodes your image and re-encodes it in the chosen format, entirely on your device."
+    },
+    "examples": {
+      "title": "Practical examples",
+      "items": [
+        "Converting a screenshot to JPG for an email attachment.",
+        "Turning a photo into WebP to lighten a website.",
+        "Converting a PNG logo to WebP while keeping transparency.",
+        "Preparing images for a platform that only accepts JPG."
+      ]
+    },
+    "useCases": {
+      "title": "When to use it",
+      "items": [
+        "Webmasters optimizing assets.",
+        "Content creators preparing images for various platforms.",
+        "Office workers fitting format requirements.",
+        "Anyone needing a different format without installing software."
+      ]
+    },
+    "limitations": {
+      "title": "Technical limits",
+      "items": [
+        "Converting to JPG flattens transparency onto a white background — the tool warns you beforehand.",
+        "Converting a lossy JPG to PNG does not restore lost quality: it just gets heavier.",
+        "Files up to 25 MB are supported."
+      ]
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "q": "Which format should I choose?",
+          "a": "Photos: WebP (lightest) or JPG. Images with transparency or sharp edges (logos, screenshots, diagrams): PNG or WebP. Platforms that ignore modern formats: JPG."
+        },
+        {
+          "q": "Will my transparent PNG keep its transparency?",
+          "a": "In PNG or WebP: yes. In JPG: impossible — the format does not support it; the tool explicitly warns you and the transparent areas will become white."
+        },
+        {
+          "q": "Does converting reduce quality?",
+          "a": "PNG conversion is lossless. JPG and WebP use the quality slider — at 90% the difference is invisible for most photos."
+        }
+      ]
+    },
+    "ui": {
+      "sourceIs": "Source: {name} ({size})",
+      "formatLabel": "Output format",
+      "qualityLabel": "Quality",
+      "flattenWarning": "Heads-up: JPG cannot store transparency. Transparent areas of your image will be replaced by a white background.",
+      "convertButton": "Convert image",
+      "resultAlt": "Conversion result",
+      "download": "Download the {format} file"
+    }
+  },
+  "imageResizer": {
+    "metaTitle": "Image Resizer — Resize Photos & Change Dimensions",
+    "metaDescription": "Resize images in pixels directly in your browser, with an optional aspect-ratio lock to avoid distortion. JPG, PNG and WebP supported, no upload.",
+    "intro": "Change the pixel dimensions of your images with an aspect-ratio lock that prevents involuntary distortion, and download the resized result.",
+    "guide": {
+      "title": "How to resize an image",
+      "steps": [
+        "Import a JPG, PNG or WebP image — its current dimensions are displayed.",
+        "Enter the new width and/or height in pixels.",
+        "Keep the lock icon enabled to preserve the aspect ratio, or disable it for free dimensions.",
+        "Resize, check the preview, and download the image."
+      ]
+    },
+    "howItWorks": {
+      "title": "Precise pixel dimensions",
+      "body": "The image is resampled to the exact pixel dimensions you enter, with high-quality interpolation. With the lock enabled, changing one side automatically adjusts the other to keep the original proportions — the most common cause of distorted photos becomes impossible."
+    },
+    "examples": {
+      "title": "Practical examples",
+      "items": [
+        "Shrinking a 4000px photo to 1200px for a website.",
+        "Preparing a 1080×1080 image for a social post.",
+        "Making a thumbnail 300px wide.",
+        "Meeting the dimension requirements of an upload form."
+      ]
+    },
+    "useCases": {
+      "title": "When to use it",
+      "items": [
+        "Bloggers and webmasters standardizing image sizes.",
+        "Community managers respecting platform dimensions.",
+        "Students preparing figures for a report.",
+        "Anyone resizing images without installing software."
+      ]
+    },
+    "limitations": {
+      "title": "Technical limits",
+      "items": [
+        "Enlarging beyond the original resolution reduces sharpness — a small image stretched to 3000px will look blurry.",
+        "Dimensions up to 10,000px per side are supported.",
+        "Files up to 25 MB."
+      ]
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "q": "How do I keep my image from being distorted?",
+          "a": "Leave the link icon active (default): width and height stay proportional, exactly like the original. Disable it only if you deliberately want different proportions."
+        },
+        {
+          "q": "Can I enlarge a small image?",
+          "a": "You can enter larger dimensions, but no tool can invent real detail: the result will be smooth or blurry. Resizing works best when shrinking."
+        },
+        {
+          "q": "What does the resize do to quality?",
+          "a": "Shrinking keeps excellent quality. The output uses the same format as your source (PNG stays PNG) with minimal recompression."
+        }
+      ]
+    },
+    "ui": {
+      "originalSize": "Original: {width}×{height} px · {size}",
+      "width": "Width (px)",
+      "height": "Height (px)",
+      "lockOn": "Aspect ratio locked — click to unlock",
+      "lockOff": "Aspect ratio unlocked — click to lock",
+      "resetSize": "Reset",
+      "resizeButton": "Resize image",
+      "resultAlt": "Resized image",
+      "download": "Download the resized image"
+    }
+  },
+  "imageCropper": {
+    "metaTitle": "Image Cropper — Crop Photos Online with Ratios",
+    "metaDescription": "Crop your images in the browser: draggable selection, preset ratios (1:1, 4:3, 16:9, 3:2), live preview and download. Works on desktop and touch screens.",
+    "intro": "Select the area of your image you want to keep, move and resize it with the mouse or your finger, use a preset ratio for a specific frame, and download the cropped result.",
+    "guide": {
+      "title": "How to crop an image",
+      "steps": [
+        "Import a JPG, PNG or WebP image.",
+        "Choose a ratio (1:1, 4:3, 16:9, 3:2) or stay in free mode.",
+        "Drag the selection box over the area to keep; its handles resize it.",
+        "Refine with the keyboard arrows if needed — then crop and download."
+      ]
+    },
+    "howItWorks": {
+      "title": "Touch and keyboard friendly",
+      "body": "The selection uses standard pointer events, so it works identically with a mouse, a trackpad or a finger on a tablet or phone. The pixel dimensions of the selected area are displayed live. Cropping extracts the exact pixels you selected — no recompression of the unselected area, no quality loss beyond the output format."
+    },
+    "examples": {
+      "title": "Practical examples",
+      "items": [
+        "Cutting a square 1:1 version of a portrait for a profile picture.",
+        "Framing a 16:9 banner from a wide screenshot.",
+        "Removing the edges of a scanned page.",
+        "Preparing a 4:3 photo for a print format."
+      ]
+    },
+    "useCases": {
+      "title": "When to use it",
+      "items": [
+        "Social media managers producing format-specific visuals.",
+        "Photographers doing quick crops without opening an editor.",
+        "Students extracting figures from screenshots.",
+        "Anyone needing a clean crop on a phone or tablet."
+      ]
+    },
+    "limitations": {
+      "title": "Technical limits",
+      "items": [
+        "The minimum selection is 16 pixels — enough for any real use.",
+        "Cropping to a ratio then enlarging later reduces quality: choose generous dimensions.",
+        "Files up to 25 MB and 12,000px per side."
+      ]
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "q": "Does it work on a phone or tablet?",
+          "a": "Yes. The selection responds to touch (drag and handles), exactly as with a mouse, and the interface adapts to small screens."
+        },
+        {
+          "q": "Can I move the selection after drawing it?",
+          "a": "Yes — drag inside the box to move it, use the corner handles to resize it, or nudge it with the keyboard arrow keys."
+        },
+        {
+          "q": "What is the difference with resizing?",
+          "a": "Cropping removes parts of the image and keeps the selected pixels at their original quality. Resizing keeps everything but changes the pixel dimensions of the whole image."
+        }
+      ]
+    },
+    "ui": {
+      "ratioLabel": "Ratio",
+      "ratioFree": "Free",
+      "newSelection": "New selection",
+      "imageAlt": "Image to crop",
+      "selectionLabel": "Crop selection",
+      "dragHint": "Drag inside to move, use the handles to resize.",
+      "cropButton": "Crop image",
+      "result": "Cropped result",
+      "resultAlt": "Cropped image",
+      "download": "Download the cropped image"
+    }
+  }
+}

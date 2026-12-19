@@ -1,0 +1,67 @@
+{
+  "home": {
+    "hero": {
+      "badge": "Free · No sign-up · Privacy-first",
+      "title": "Smart online tools for text, PDFs and images",
+      "subtitle": "Count words, edit text, merge PDFs, compress images and much more — 20 fast, free tools that run entirely in your browser. No account, no upload, no limits on your data.",
+      "searchPlaceholder": "Search a tool: word counter, merge PDF, QR code…",
+      "searchButton": "Search"
+    },
+    "popular": {
+      "title": "Most popular tools",
+      "subtitle": "The tools our visitors use the most"
+    },
+    "categories": {
+      "title": "Browse by category",
+      "subtitle": "Five families of tools for everyday tasks",
+      "explore": "Explore {category}"
+    },
+    "benefits": {
+      "title": "Why SmartTools Hub?",
+      "subtitle": "A platform built around three commitments",
+      "items": {
+        "free": {
+          "title": "Free & unlimited",
+          "description": "Every tool works without an account and without payment. No watermark, no daily quota on core features."
+        },
+        "private": {
+          "title": "Your files stay local",
+          "description": "Texts, PDFs and images are processed inside your browser. Nothing is uploaded, stored or shared — ever."
+        },
+        "fast": {
+          "title": "Instant results",
+          "description": "Because everything runs locally, results appear as soon as you type, with no upload waiting time."
+        },
+        "multilingual": {
+          "title": "English & French",
+          "description": "The whole platform, including every tool interface, is available in both languages."
+        },
+        "accessible": {
+          "title": "Accessible everywhere",
+          "description": "Designed to work on desktop, tablet and phone, with keyboard navigation and screen-reader support."
+        },
+        "honest": {
+          "title": "No dark patterns",
+          "description": "No fake buttons, no forced redirections, no misleading ads. Tools first, everything else second."
+        }
+      }
+    },
+    "recentlyAdded": {
+      "title": "Recently added tools",
+      "subtitle": "New utilities joining the collection"
+    },
+    "privacy": {
+      "title": "Privacy is not a feature — it is the foundation",
+      "description": "Most online tools send your documents to a server. We took the opposite approach: SmartTools Hub runs every conversion, compression and calculation inside your own browser. Your essays, contracts, invoices and photos never leave your device, and that is a technical guarantee, not a promise.",
+      "cta": "Read our privacy policy",
+      "bullet1": "No file upload — processing is 100% local",
+      "bullet2": "No account required",
+      "bullet3": "No tracking of the content you process"
+    },
+    "cta": {
+      "title": "Ready to get to work?",
+      "description": "Browse the full catalogue and find the exact tool you need.",
+      "button": "Explore all 20 tools"
+    }
+  }
+}

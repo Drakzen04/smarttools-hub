@@ -1,0 +1,81 @@
+{
+  "qrCodeGenerator": {
+    "metaTitle": "Générateur de QR code — PNG et SVG gratuits",
+    "metaDescription": "Créez des QR codes depuis un texte ou une URL dans votre navigateur : taille et couleurs personnalisées, aperçu en direct, téléchargement PNG et SVG. Sans filigrane.",
+    "intro": "Transformez n'importe quel texte ou URL en QR code — choisissez la taille, les couleurs, suivez l'aperçu en direct, et téléchargez-le en PNG ou SVG. Sans filigrane, sans compte, rien ne quitte votre appareil.",
+    "guide": {
+      "title": "Comment générer un QR code",
+      "steps": [
+        "Saisissez ou collez votre texte ou votre URL dans le champ.",
+        "Choisissez la taille (256, 512 ou 1024 pixels) et les couleurs.",
+        "L'aperçu se met à jour instantanément pendant la saisie.",
+        "Téléchargez le QR code en PNG (pour l'écran) ou SVG (pour l'impression et le web)."
+      ]
+    },
+    "howItWorks": {
+      "title": "Des codes fiables, générés localement",
+      "body": "Le QR code est construit par une bibliothèque open source éprouvée, exécutée dans votre navigateur, avec un niveau de correction d'erreur moyen (M) — un bon équilibre entre densité et lisibilité. Les URL sont détectées et signalées ; tout autre texte fonctionne aussi (chaînes Wi-Fi, numéros de téléphone, messages simples). L'export SVG est une image vectorielle qui reste nette à toutes les tailles d'impression."
+    },
+    "examples": {
+      "title": "Exemples concrets",
+      "items": [
+        "Renvoyer vers votre site depuis un flyer ou une carte de visite.",
+        "Partager un réseau Wi-Fi sur une affiche de conférence.",
+        "Encoder un numéro de téléphone ou un SMS prérempli.",
+        "Ajouter un lien scannable sur une carte de restaurant ou un emballage."
+      ]
+    },
+    "useCases": {
+      "title": "Dans quels cas l'utiliser",
+      "items": [
+        "Petites entreprises imprimant des supports marketing.",
+        "Organisateurs d'événements mettant des liens sur billets et affiches.",
+        "Enseignants partageant des ressources en classe.",
+        "Toute personne voulant un QR code fiable sans filigrane."
+      ]
+    },
+    "limitations": {
+      "title": "Limites techniques",
+      "items": [
+        "Jusqu'à 2 000 caractères — au-delà, les QR codes deviennent trop denses pour être scannés de façon fiable.",
+        "Des couleurs de premier plan très claires sur fond très sombre peuvent perturber certains lecteurs ; gardez un contraste fort.",
+        "L'outil encode du contenu ; il ne peut pas suivre les scans (pas d'analytics, pas d'URLs dynamiques)."
+      ]
+    },
+    "faq": {
+      "title": "Questions fréquentes",
+      "items": [
+        {
+          "q": "Les QR codes générés sont-ils libres pour un usage commercial ?",
+          "a": "Oui. Les codes ne contiennent ni filigrane, ni expiration, ni pistage : ce sont des QR codes standards dont vous êtes pleinement propriétaire."
+        },
+        {
+          "q": "Quelle différence entre PNG et SVG ?",
+          "a": "Le PNG est une image à taille fixe, idéale pour les écrans et documents. Le SVG est un format vectoriel qui reste parfaitement net à toute taille — préférez-le pour les grandes impressions (bâches, affiches)."
+        },
+        {
+          "q": "Puis-je encoder autre chose qu'une URL ?",
+          "a": "Oui : n'importe quel texte jusqu'à 2 000 caractères. Exemples courants : chaînes de configuration Wi-Fi, numéros de téléphone, vCards ou messages simples."
+        },
+        {
+          "q": "Les codes expirent-ils ou tracent-ils les scans ?",
+          "a": "Non. Ce sont des QR codes statiques : le contenu est encodé directement dans l'image, sans service intermédiaire. Ils fonctionnent pour toujours et ne tracent rien."
+        }
+      ]
+    },
+    "ui": {
+      "inputLabel": "Texte ou URL à encoder",
+      "inputPlaceholder": "https://exemple.fr",
+      "notUrlNote": "Note : ce texte n'est pas une URL — le QR code l'encodera comme texte brut.",
+      "tooLong": "Texte trop long : les QR codes acceptent jusqu'à 2 000 caractères pour un scan fiable.",
+      "sizeLabel": "Taille",
+      "colorLabel": "Couleurs",
+      "darkColor": "Motif",
+      "lightColor": "Fond",
+      "presetsLabel": "Préréglages",
+      "qrAlt": "Aperçu du QR code",
+      "emptyPreview": "Le QR code apparaîtra ici",
+      "svgNote": "Le fichier SVG est une image vectorielle : parfait pour imprimer à toutes les tailles."
+    }
+  }
+}

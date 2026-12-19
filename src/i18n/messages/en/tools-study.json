@@ -1,0 +1,249 @@
+{
+  "percentageCalculator": {
+    "metaTitle": "Percentage Calculator — Steps Included, Free Online Tool",
+    "metaDescription": "Calculate percentages with the steps shown: X% of a number, percentage between two values, increases, decreases and variation. Handles division by zero.",
+    "intro": "Compute any percentage in seconds — with the full calculation steps displayed, so you can check (and learn) how the result was obtained.",
+    "guide": {
+      "title": "How to use the Percentage Calculator",
+      "steps": [
+        "Pick the calculation mode you need at the top.",
+        "Enter your two numbers (they accept decimals, e.g. 12.5).",
+        "The result appears instantly with the percentage in bold.",
+        "Read the steps below the result, and copy them if you need to show your work."
+      ]
+    },
+    "howItWorks": {
+      "title": "Five modes, always with the steps",
+      "body": "“X% of N” multiplies the number by the percentage divided by 100. “Percentage between” divides the first value by the second and multiplies by 100. Increase and decrease compare the difference to the starting value. All modes show the intermediate operations, and division by zero (like “what percentage of 0?”) is refused with a clear message instead of an error code."
+    },
+    "examples": {
+      "title": "Practical examples",
+      "items": [
+        "A 120€ jacket at −30%: 30% of 120 = 36€ discount.",
+        "You scored 42 out of 50: 42 is 84% of 50.",
+        "A price went from 80€ to 100€: that is a 25% increase.",
+        "Your savings grew from 2,000€ to 2,400€: a 20% variation."
+      ]
+    },
+    "useCases": {
+      "title": "When to use it",
+      "items": [
+        "Students checking homework with the steps to justify it.",
+        "Shoppers computing discounts and VAT.",
+        "Sellers calculating margins and price changes.",
+        "Anyone comparing two values quickly and reliably."
+      ]
+    },
+    "limitations": {
+      "title": "Technical limits",
+      "items": [
+        "Results are rounded to 4 decimal places for display; the computation itself uses full precision.",
+        "Percentages beyond ±100% are valid (an increase can be more than 100%) — the tool does not artificially cap them."
+      ]
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "q": "Why does the tool refuse “percentage of 0”?",
+          "a": "Because dividing by zero has no mathematical answer. Instead of showing a wrong result, the tool explains the problem — the honest behavior for homework too."
+        },
+        {
+          "q": "Are decimal numbers accepted?",
+          "a": "Yes, with a dot or a comma (12.5 or 12,5). The steps display up to 4 decimals, the computation is exact."
+        },
+        {
+          "q": "Can I copy the calculation steps?",
+          "a": "Yes — the copy button copies the complete step-by-step calculation, perfect for pasting into homework or a report."
+        }
+      ]
+    },
+    "ui": {
+      "modeLabel": "Calculation mode",
+      "modes": {
+        "of": "X% of N",
+        "between": "A is what % of B",
+        "increase": "Increase from A to B",
+        "decrease": "Decrease from A to B",
+        "change": "Variation between A and B"
+      },
+      "labels": {
+        "x": "Percentage (%)",
+        "n": "Number",
+        "a": "Value A",
+        "b": "Value B",
+        "from": "From (initial value)",
+        "to": "To (final value)"
+      },
+      "placeholder": "Enter your numbers — the result and its steps appear here.",
+      "divideByZero": "Division by zero: a percentage of 0 is not defined. Choose a non-zero second value.",
+      "invalidInput": "Please enter valid numbers."
+    }
+  },
+  "essayWordCounter": {
+    "metaTitle": "Essay Word Counter — Goals, Range and Progress",
+    "metaDescription": "Count the words of your essay, set a target and a min/max range, and track your progress live. Built for students, 100% local and free.",
+    "intro": "A word counter designed for essays and dissertations: set your word-count target and the accepted range, then watch your progress as you write — with paragraphs, sentences and reading time included.",
+    "guide": {
+      "title": "How to use the Essay Word Counter",
+      "steps": [
+        "Set your word target and the minimum/maximum range accepted by your instructions.",
+        "Paste or write your essay in the text area.",
+        "Track your progress with the bar, and the number of words remaining or in excess.",
+        "Copy your statistics or start over with one click."
+      ]
+    },
+    "howItWorks": {
+      "title": "Made for academic writing",
+      "body": "The counter follows the same rules as common word processors (apostrophized and hyphenated words count as one), so the number you see matches what your teacher's software shows. The progress bar turns amber as you approach the target and red beyond it, and the range indicator tells you at a glance whether you are within the accepted bounds."
+    },
+    "examples": {
+      "title": "Practical examples",
+      "items": [
+        "A 2,000-word assignment with a ±10% tolerance: set the range 1800–2200.",
+        "A dissertation abstract limited to 300 words.",
+        "A university personal statement capped at 4,000 characters.",
+        "Checking a paragraph stays under the 150-word guideline."
+      ]
+    },
+    "useCases": {
+      "title": "When to use it",
+      "items": [
+        "Students writing graded essays with word limits.",
+        "Candidates writing applications and motivation letters.",
+        "Authors respecting submission guidelines.",
+        "Non-native speakers checking length guidelines."
+      ]
+    },
+    "limitations": {
+      "title": "Technical limits",
+      "items": [
+        "Institutions may count words slightly differently (footnotes, citations, numbers); check your course's rules.",
+        "The reading time estimate assumes 200 words per minute."
+      ]
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "q": "Will my count match my university's software?",
+          "a": "The counter uses the standard word-processor convention (apostrophes and hyphens keep words together), which matches Word and Google Docs in most cases. Keep a small margin for edge cases."
+        },
+        {
+          "q": "Can I follow a range like “1500 words ± 10%”?",
+          "a": "Yes: set the goal to 1500 and the min/max range to 1350–1650. The indicator turns green only when you are inside the range."
+        },
+        {
+          "q": "Is my essay sent anywhere?",
+          "a": "No — counting happens in your browser. Your draft never leaves your device."
+        }
+      ]
+    },
+    "ui": {
+      "goalLabel": "Word target",
+      "minLabel": "Minimum",
+      "maxLabel": "Maximum",
+      "placeholder": "Write or paste your essay here…",
+      "words": "Words",
+      "sentences": "Sentences",
+      "paragraphs": "Paragraphs",
+      "readingTime": "Reading time",
+      "goal": "Target",
+      "range": "Range",
+      "remaining": "{count, plural, one {# word remaining} other {# words remaining}}",
+      "over": "{count, plural, one {# word over the target} other {# words over the target}}",
+      "reached": "Target reached!",
+      "withinRange": "Within range",
+      "rangeLabel": "Range: {min}–{max}",
+      "progressLabel": "Progress toward the target",
+      "rangeHint": "The indicator is green only when your word count is inside your min/max range."
+    }
+  },
+  "citationGenerator": {
+    "metaTitle": "Citation Generator — APA & MLA References, Free",
+    "metaDescription": "Generate APA 7 and MLA 9 citations for books, articles and websites from the information you provide. No invented data — always verify against your style guide.",
+    "intro": "Build clean APA or MLA references for books, journal articles and websites. You provide the real information, the tool formats it — and never invents a missing piece.",
+    "guide": {
+      "title": "How to generate a citation",
+      "steps": [
+        "Choose the source type: book, article or website.",
+        "Choose the style: APA (7th edition) or MLA (9th edition).",
+        "Fill in the fields — the ones marked * are required, others are optional.",
+        "The formatted reference appears in real time; copy it with one click."
+      ]
+    },
+    "howItWorks": {
+      "title": "Honest formatting",
+      "body": "The tool applies the official conventions of each style: parentheses and year placement for APA, quotation marks and container order for MLA. Missing optional fields (URL, access date) simply do not appear; a required field left empty blocks the generation with an explicit message instead of producing a broken reference."
+    },
+    "examples": {
+      "title": "Practical examples",
+      "items": [
+        "Citing a textbook chapter in APA for a psychology paper.",
+        "Referencing a news article in MLA for a literature essay.",
+        "Citing a website with a retrieval date for a report.",
+        "Building a bibliography entry from a journal's DOI page."
+      ]
+    },
+    "useCases": {
+      "title": "When to use it",
+      "items": [
+        "Students writing essays and research papers.",
+        "Authors preparing a bibliography.",
+        "Journalists citing sources in their articles.",
+        "Anyone formatting a reference without bibliographic software."
+      ]
+    },
+    "limitations": {
+      "title": "Technical limits",
+      "items": [
+        "Institutions and journals sometimes apply local variants: always check the generated reference against your establishment's official guide.",
+        "The tool formats the information you provide; it does not search databases or verify that the source exists."
+      ]
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "q": "Does the tool invent missing information?",
+          "a": "Never. Missing optional fields are simply omitted, and a missing required field blocks the generation. A citation only contains what you provided."
+        },
+        {
+          "q": "What are the differences between APA and MLA?",
+          "a": "APA puts the year right after the author and is common in social sciences; MLA is standard in literature and uses quotation marks around titles with a different element order."
+        },
+        {
+          "q": "Is the generated reference guaranteed correct?",
+          "a": "The tool follows APA 7 and MLA 9 conventions for the common cases, but schools and journals may require local variants. Always verify against your official guide — the reminder is there on purpose."
+        }
+      ]
+    },
+    "ui": {
+      "typeLabel": "Source type",
+      "styleLabel": "Style",
+      "types": {
+        "book": "Book",
+        "article": "Article",
+        "website": "Website"
+      },
+      "fields": {
+        "author": "Author (Last, First)",
+        "year": "Year",
+        "title": "Title",
+        "titlePlaceholder": "Title of the work",
+        "publisher": "Publisher",
+        "journal": "Journal name",
+        "siteName": "Site name",
+        "containerPlaceholder": "e.g. Oxford University Press",
+        "articleDetails": "Volume (issue), pages",
+        "url": "URL",
+        "accessDate": "Access date",
+        "author_short": "author"
+      },
+      "resultLabel": "{style} reference",
+      "copyHint": "Paste it into your document and check the italics after pasting.",
+      "missingFields": "To generate the reference, fill in: {fields}.",
+      "verifyDisclaimer": "Generated citations must be verified against the official style guide of your school or publisher."
+    }
+  }
+}
