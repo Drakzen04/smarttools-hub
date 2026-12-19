@@ -1,0 +1,180 @@
+@import "tailwindcss";
+
+/* Dark mode is driven by the `.dark` class set by next-themes. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Brand palette (cahier des charges §6) */
+  --color-primary-50: #eff6ff;
+  --color-primary-100: #dbeafe;
+  --color-primary-200: #bfdbfe;
+  --color-primary-300: #93c5fd;
+  --color-primary-400: #60a5fa;
+  --color-primary-500: #3b82f6;
+  --color-primary-600: #2563eb;
+  --color-primary-700: #1d4ed8;
+  --color-primary-800: #1e40af;
+  --color-primary-900: #1e3a8a;
+
+  --color-secondary-400: #38bdf8;
+  --color-secondary-500: #0ea5e9;
+  --color-secondary-600: #0284c7;
+
+  --color-accent-400: #2dd4bf;
+  --color-accent-500: #14b8a6;
+  --color-accent-600: #0d9488;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  --shadow-soft: 0 1px 3px 0 rgb(15 23 42 / 0.06), 0 4px 14px -2px rgb(15 23 42 / 0.07);
+  --shadow-lift: 0 2px 8px -1px rgb(15 23 42 / 0.08), 0 12px 28px -6px rgb(15 23 42 / 0.12);
+
+  --animate-fade-in: fade-in 0.35s ease-out both;
+
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+/* Semantic surface tokens that flip with the theme */
+:root {
+  --background: #f8fafc; /* slate-50 */
+  --foreground: #0f172a; /* slate-900 */
+  --card: #ffffff;
+  --card-foreground: #0f172a;
+  --muted: #475569; /* slate-600 */
+  --muted-foreground: #64748b; /* slate-500 */
+  --border: #e2e8f0; /* slate-200 */
+  --input: #e2e8f0;
+  --ring: #2563eb;
+  --surface-hover: #f1f5f9; /* slate-100 */
+  --diff-add: #dcfce7;
+  --diff-add-strong: #86efac;
+  --diff-remove: #fee2e2;
+  --diff-remove-strong: #fca5a5;
+}
+
+.dark {
+  --background: #0f172a; /* slate-900 */
+  --foreground: #e2e8f0; /* slate-200 */
+  --card: #1e293b; /* slate-800 */
+  --card-foreground: #e2e8f0;
+  --muted: #94a3b8; /* slate-400 */
+  --muted-foreground: #94a3b8;
+  --border: #334155; /* slate-700 */
+  --input: #334155;
+  --ring: #60a5fa;
+  --surface-hover: #334155; /* slate-700 */
+  --diff-add: #14532d;
+  --diff-add-strong: #166534;
+  --diff-remove: #7f1d1d;
+  --diff-remove-strong: #991b1b;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border-subtle: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-surface-hover: var(--surface-hover);
+  --color-diff-add: var(--diff-add);
+  --color-diff-add-strong: var(--diff-add-strong);
+  --color-diff-remove: var(--diff-remove);
+  --color-diff-remove-strong: var(--diff-remove-strong);
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  /* Visible focus for keyboard users (WCAG 2.4.7) */
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .card {
+    @apply rounded-xl border border-border-subtle bg-card shadow-[var(--shadow-soft)];
+  }
+
+  /* Shared button base. Tailwind v4 only allows @apply with real
+     utilities, so the base is a grouped selector instead of a
+     `btn` custom class referenced by the variants. */
+  .btn,
+  .btn-primary,
+  .btn-secondary,
+  .btn-ghost,
+  .btn-danger {
+    @apply inline-flex cursor-pointer items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-sm font-medium transition-colors duration-150 disabled:pointer-events-none disabled:opacity-50;
+  }
+
+  .btn-primary {
+    @apply bg-primary-600 text-white hover:bg-primary-700 dark:bg-primary-500 dark:hover:bg-primary-600;
+  }
+
+  .btn-secondary {
+    @apply border border-border-subtle bg-card text-foreground hover:bg-surface-hover;
+  }
+
+  .btn-ghost {
+    @apply text-muted hover:bg-surface-hover hover:text-foreground;
+  }
+
+  .btn-danger {
+    @apply bg-red-600 text-white hover:bg-red-700;
+  }
+
+  .field {
+    @apply w-full rounded-lg border border-input bg-card px-3 py-2 text-sm text-foreground placeholder:text-muted-foreground focus:border-primary-500 focus:outline-none focus:ring-2 focus:ring-primary-500/30;
+  }
+
+  .label {
+    @apply mb-1.5 block text-sm font-medium text-foreground;
+  }
+
+  .text-link {
+    @apply font-medium text-primary-600 underline-offset-4 hover:underline dark:text-primary-400;
+  }
+}
+
+/* Scrollbar styling (subtle, theme-aware) */
+@media (prefers-reduced-motion: no-preference) {
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--input);
+    border-radius: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+}
